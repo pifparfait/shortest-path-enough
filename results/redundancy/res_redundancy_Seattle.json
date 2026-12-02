@@ -1,0 +1,49 @@
+{
+ "city": "Seattle",
+ "bbox": [
+  -122.5414915,
+  47.1409751,
+  -121.3662774,
+  47.8169079
+ ],
+ "seed": 2015,
+ "walk": {
+  "nodes": 844529,
+  "undirected_edges": 1111634,
+  "alpha": 0.15813950183919628,
+  "dead_end_share": 0.16712510760435698,
+  "mean_degree": 2.6325537666557337,
+  "n_pairs": 392,
+  "circuity_median": 1.3143237091127795,
+  "R3_share_alt_within_10pct": 0.3673469387755102,
+  "alt_ratio_median": 1.273337624256839,
+  "no_alt_share": 0.40561224489795916,
+  "seconds": 26.5
+ },
+ "bike": {
+  "nodes": 837710,
+  "undirected_edges": 1100394,
+  "alpha": 0.15678801968467515,
+  "dead_end_share": 0.17429062563416933,
+  "mean_degree": 2.627147819651192,
+  "n_pairs": 390,
+  "circuity_median": 1.307338764044593,
+  "R3_share_alt_within_10pct": 0.39487179487179486,
+  "alt_ratio_median": 1.1895123501586509,
+  "no_alt_share": 0.382051282051282,
+  "seconds": 26.8
+ },
+ "car": {
+  "nodes": 422318,
+  "undirected_edges": 506280,
+  "alpha": 0.09940790712157144,
+  "dead_end_share": 0.26035594031038223,
+  "mean_degree": 2.397624538854607,
+  "n_pairs": 390,
+  "circuity_median": 1.372144030068899,
+  "R3_share_alt_within_10pct": 0.04871794871794872,
+  "alt_ratio_median": Infinity,
+  "no_alt_share": 0.6820512820512821,
+  "seconds": 12.0
+ }
+}

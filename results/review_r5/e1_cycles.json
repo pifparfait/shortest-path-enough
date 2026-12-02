@@ -1,0 +1,92 @@
+{
+ "walk": {
+  "routes": 20000,
+  "failed": 0,
+  "sample_seconds": 2.323638677597046,
+  "theta": 1.0,
+  "share_routes_with_revisited_node": 0.9757,
+  "share_with_immediate_backtrack": 0.9744,
+  "mean_repeated_node_visits_per_route": 41.3399,
+  "mean_backtracks_per_route": 24.46965,
+  "cost_ratio": {
+   "mean": 3.708793939472095,
+   "median": 3.3359537975227065,
+   "p95": 7.211935866607006,
+   "p99": 10.23639778499186,
+   "max": 22.101070093012424,
+   "share_eq_1_within_1e9": 0.01275
+  },
+  "edge_ratio": {
+   "mean": 3.7870827663128184,
+   "median": 3.3333333333333335,
+   "p95": 7.7,
+   "p99": 11.166666666666666,
+   "max": 36.5
+  },
+  "mean_edges": 80.76965,
+  "mean_sp_edges": 22.1597,
+  "mean_cost_km": 4.064199754897466,
+  "mean_sp_cost_km": 1.2480246902991585,
+  "zero_length_sp_excluded": 0
+ },
+ "bike": {
+  "routes": 20000,
+  "failed": 0,
+  "sample_seconds": 1.8971059322357178,
+  "theta": 32.0,
+  "share_routes_with_revisited_node": 0.73275,
+  "share_with_immediate_backtrack": 0.7297,
+  "mean_repeated_node_visits_per_route": 3.6659,
+  "mean_backtracks_per_route": 3.29965,
+  "cost_ratio": {
+   "mean": 1.0766967268872867,
+   "median": 1.0646640065230906,
+   "p95": 1.1918147002569728,
+   "p99": 1.2902211322518942,
+   "max": 1.82577798027903,
+   "share_eq_1_within_1e9": 0.0435
+  },
+  "edge_ratio": {
+   "mean": 0.9964841852859602,
+   "median": 1.0,
+   "p95": 1.3272727272727274,
+   "p99": 1.5555555555555556,
+   "max": 5.086956521739131
+  },
+  "mean_edges": 47.37915,
+  "mean_sp_edges": 49.7493,
+  "mean_cost_km": 2.990982517833024,
+  "mean_sp_cost_km": 2.795861457472032,
+  "zero_length_sp_excluded": 0
+ },
+ "car": {
+  "routes": 20000,
+  "failed": 0,
+  "sample_seconds": 3.1918861865997314,
+  "theta": 1.0,
+  "share_routes_with_revisited_node": 0.9919,
+  "share_with_immediate_backtrack": 0.99075,
+  "mean_repeated_node_visits_per_route": 68.62195,
+  "mean_backtracks_per_route": 41.6294,
+  "cost_ratio": {
+   "mean": 2.2826912357624853,
+   "median": 1.9995519892174176,
+   "p95": 4.180366252892668,
+   "p99": 5.900373285683069,
+   "max": 14.455616787381134,
+   "share_eq_1_within_1e9": 0.00485
+  },
+  "edge_ratio": {
+   "mean": 2.426627679333978,
+   "median": 2.19087439278279,
+   "p95": 4.375138888888887,
+   "p99": 6.250108695652156,
+   "max": 15.666666666666666
+  },
+  "mean_edges": 187.78825,
+  "mean_sp_edges": 89.19215,
+  "mean_cost_km": 14.097176047844387,
+  "mean_sp_cost_km": 7.529858857858513,
+  "zero_length_sp_excluded": 0
+ }
+}

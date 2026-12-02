@@ -1,0 +1,207 @@
+{
+ "city": "tc",
+ "n_identical_trips": 119,
+ "engine_mean_ll": {
+  "PI": -2.238006553812269,
+  "SPpen": -2.264573388060217,
+  "SP": -2.254362679042813
+ },
+ "settings": [
+  {
+   "setting": "floor 1e-06",
+   "mean_ll": {
+    "Sonnet 5.5 30-shot": -2.217803010047019,
+    "Engine PI": -2.238006553812269,
+    "Engine SPpen": -2.264573388060217,
+    "Engine SP": -2.254362679042813
+   },
+   "ranking": [
+    "Sonnet 5.5 30-shot",
+    "Engine PI",
+    "Engine SP",
+    "Engine SPpen"
+   ],
+   "engine_PI_rank": 2
+  },
+  {
+   "setting": "floor 1e-05",
+   "mean_ll": {
+    "Sonnet 5.5 30-shot": -2.217814807612684,
+    "Engine PI": -2.238006553812269,
+    "Engine SPpen": -2.264573388060217,
+    "Engine SP": -2.254362679042813
+   },
+   "ranking": [
+    "Sonnet 5.5 30-shot",
+    "Engine PI",
+    "Engine SP",
+    "Engine SPpen"
+   ],
+   "engine_PI_rank": 2
+  },
+  {
+   "setting": "floor 0.0001",
+   "mean_ll": {
+    "Sonnet 5.5 30-shot": -2.217933452088939,
+    "Engine PI": -2.238006553812269,
+    "Engine SPpen": -2.264573388060217,
+    "Engine SP": -2.254362679042813
+   },
+   "ranking": [
+    "Sonnet 5.5 30-shot",
+    "Engine PI",
+    "Engine SP",
+    "Engine SPpen"
+   ],
+   "engine_PI_rank": 2
+  },
+  {
+   "setting": "floor 0.001",
+   "mean_ll": {
+    "Sonnet 5.5 30-shot": -2.223220184279823,
+    "Engine PI": -2.238006553812269,
+    "Engine SPpen": -2.264573388060217,
+    "Engine SP": -2.254362679042813
+   },
+   "ranking": [
+    "Sonnet 5.5 30-shot",
+    "Engine PI",
+    "Engine SP",
+    "Engine SPpen"
+   ],
+   "engine_PI_rank": 2
+  },
+  {
+   "setting": "floor 0.01",
+   "mean_ll": {
+    "Sonnet 5.5 30-shot": -2.3094319054190087,
+    "Engine PI": -2.238006553812269,
+    "Engine SPpen": -2.264573388060217,
+    "Engine SP": -2.254362679042813
+   },
+   "ranking": [
+    "Engine PI",
+    "Engine SP",
+    "Engine SPpen",
+    "Sonnet 5.5 30-shot"
+   ],
+   "engine_PI_rank": 1
+  },
+  {
+   "setting": "mix 0.01",
+   "mean_ll": {
+    "Sonnet 5.5 30-shot": -2.2186322171473494,
+    "Engine PI": -2.238006553812269,
+    "Engine SPpen": -2.264573388060217,
+    "Engine SP": -2.254362679042813
+   },
+   "ranking": [
+    "Sonnet 5.5 30-shot",
+    "Engine PI",
+    "Engine SP",
+    "Engine SPpen"
+   ],
+   "engine_PI_rank": 2
+  },
+  {
+   "setting": "mix 0.05",
+   "mean_ll": {
+    "Sonnet 5.5 30-shot": -2.225292808557907,
+    "Engine PI": -2.238006553812269,
+    "Engine SPpen": -2.264573388060217,
+    "Engine SP": -2.254362679042813
+   },
+   "ranking": [
+    "Sonnet 5.5 30-shot",
+    "Engine PI",
+    "Engine SP",
+    "Engine SPpen"
+   ],
+   "engine_PI_rank": 2
+  }
+ ],
+ "true_option_prob_below": {
+  "Sonnet 5.5 30-shot": {
+   "1e-06": 0,
+   "0.0001": 0,
+   "0.001": 0,
+   "0.01": 9
+  }
+ },
+ "true_option_prob_exact_zero": {
+  "Sonnet 5.5 30-shot": 0
+ },
+ "order": {
+  "true_position_counts_D1_to_D10": [
+   10,
+   13,
+   10,
+   10,
+   13,
+   12,
+   14,
+   16,
+   13,
+   8
+  ],
+  "expected_if_uniform": 11.9,
+  "Sonnet 5.5 30-shot": {
+   "mean_prob_mass_by_position": [
+    0.08146637887823834,
+    0.08179673360972947,
+    0.09914362736659568,
+    0.10352254285020694,
+    0.069671385272185,
+    0.07797889887319658,
+    0.0909121829250912,
+    0.1120236321366933,
+    0.12379135448176298,
+    0.15969326360630046
+   ],
+   "true_freq_by_position": [
+    0.08403361344537816,
+    0.1092436974789916,
+    0.08403361344537816,
+    0.08403361344537816,
+    0.1092436974789916,
+    0.10084033613445378,
+    0.11764705882352941,
+    0.13445378151260504,
+    0.1092436974789916,
+    0.06722689075630252
+   ],
+   "spearman_position_vs_mass": [
+    0.6242424242424242,
+    0.053717767217167436
+   ],
+   "mean_ll_by_true_position_floor1e-4": [
+    -2.0398944701423254,
+    -1.765295179602751,
+    -1.92355332056406,
+    -2.6238967232809967,
+    -2.7772746332381715,
+    -2.570642954297383,
+    -2.460506232265202,
+    -2.2526555644610324,
+    -1.8400086672707527,
+    -1.7188927965007035
+   ],
+   "top1_dest_position_hist": [
+    10,
+    7,
+    15,
+    12,
+    5,
+    6,
+    5,
+    14,
+    19,
+    26
+   ],
+   "ll_slope_per_position_floor1e-4": 0.00035475882907370877
+  },
+  "chi2_true_position_uniform": 4.277310924369748,
+  "chi2_p": 0.892231158375261,
+  "note": "Order is randomised once per trip (build_sets seed 0, rng.shuffle); each trip was shown to the LLM in ONE order only, so a counterfactual permutation effect (same trip, different order) is NOT recoverable; only position-vs-mass associations are."
+ }
+}

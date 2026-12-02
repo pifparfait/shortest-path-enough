@@ -1,0 +1,49 @@
+{
+ "city": "Concepcion",
+ "bbox": [
+  -73.25,
+  -37.2,
+  -72.75,
+  -36.6
+ ],
+ "seed": 2015,
+ "walk": {
+  "nodes": 73876,
+  "undirected_edges": 95948,
+  "alpha": 0.1493972804862366,
+  "dead_end_share": 0.20564188640424494,
+  "mean_degree": 2.5975418268449837,
+  "n_pairs": 387,
+  "circuity_median": 1.3169533357747762,
+  "R3_share_alt_within_10pct": 0.15503875968992248,
+  "alt_ratio_median": Infinity,
+  "no_alt_share": 0.5116279069767442,
+  "seconds": 4.2
+ },
+ "bike": {
+  "nodes": 73197,
+  "undirected_edges": 94978,
+  "alpha": 0.14879533298266948,
+  "dead_end_share": 0.20827356312417175,
+  "mean_degree": 2.5951336803420904,
+  "n_pairs": 389,
+  "circuity_median": 1.336332819722704,
+  "R3_share_alt_within_10pct": 0.15167095115681234,
+  "alt_ratio_median": Infinity,
+  "no_alt_share": 0.5398457583547558,
+  "seconds": 4.1
+ },
+ "car": {
+  "nodes": 48939,
+  "undirected_edges": 61778,
+  "alpha": 0.1311904202384723,
+  "dead_end_share": 0.2077484215043217,
+  "mean_degree": 2.5246940068248227,
+  "n_pairs": 380,
+  "circuity_median": 1.4411178935727427,
+  "R3_share_alt_within_10pct": 0.018421052631578946,
+  "alt_ratio_median": Infinity,
+  "no_alt_share": 0.7552631578947369,
+  "seconds": 2.0
+ }
+}

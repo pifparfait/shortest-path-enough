@@ -18,10 +18,15 @@ The engine weights every route to every destination by the exponential of minus 
 | `code/barrido/` | θ sweeps, κ table, implausible-speed audits, cleaned refits, multiverse and swap diagnostics, accessibility (tier rival) on cleaned walks |
 | `code/llm_costo/` | LLM decision-engine comparison (prompt construction, scoring, identical-trip analysis) |
 | `code/paper_figs/` | Figure scripts |
-| `results/` | Aggregate results (JSON) written by the scripts above, mirroring the `code/` folders |
+| `code/review_r5/` | Review round 5: LLM comparison on ~300 trips per city, option-order and permutation tests, extra models, learning curve with regularised destination attractiveness, probability-floor sensitivity, route-cycle statistics and computational baselines (engine, Dijkstra, per-agent recursive logit, detours, contraction hierarchies) |
+| `code/review_r6/` | Review round 6: nested shortest-path rival check, decomposition of the Table 2 contrasts into mode and destination parts, equivalence (TOST) test, cleaning rule that does not use network distances, exact optimal-route comparator F_opt with its unit test |
+| `code/nyc_k1/`, `code/redundancy/` | New York pre-registered test (Manhattan, Brooklyn); see `results/redundancy/` for the frozen prediction and the outcome |
+| `results/` | Aggregate results (JSON, Markdown reports) written by the scripts above, mirroring the `code/` folders |
 | `figures/` | The figures of the paper and its supplement |
 
 Most comments and some file names are in Spanish.
+
+The scripts in `code/review_r5/` and `code/review_r6/` are the exact versions that produced the reports in `results/review_r5/` and `results/review_r6/`. They locate sibling folders through paths relative to `code/` (for example `code/gran_concepcion`), and read stored aggregate results and local data from the places named in the script headers (`EOD_ROOT`, `CONC_ROADS_SHP`, `MATS_DIR`, `R6MATS`, `R5_CACHE`). Walking impedance matrices (`*.npy`) are not included; `code/review_r6/r6_mats.py` and `code/paper_figs/recompute_pi256.py` regenerate the ones that were stored in temporary folders.
 
 ## Data
 

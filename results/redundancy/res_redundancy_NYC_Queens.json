@@ -1,0 +1,28 @@
+{
+ "unit": "Queens",
+ "counties": [
+  "081"
+ ],
+ "bbox": [
+  -73.96262,
+  40.543737,
+  -73.70036,
+  40.80579
+ ],
+ "seed": 2015,
+ "roads_used": 148856,
+ "nodes_in_unit": 241515,
+ "walk": {
+  "nodes": 242115,
+  "undirected_edges": 351349,
+  "alpha": 0.22558727864112757,
+  "dead_end_share": 0.06299898808417488,
+  "mean_degree": 2.90233153666646,
+  "n_pairs": 399,
+  "circuity_median": 1.188141902009142,
+  "R3_share_alt_within_10pct": 0.7393483709273183,
+  "alt_ratio_median": 1.0343287589095562,
+  "no_alt_share": 0.16791979949874686,
+  "seconds": 16.1
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "HAS_OPENMP": false,
+ "modes": {
+  "walk": {
+   "build_topology_s": 1.1607221249723807,
+   "customize_s": 0.008170707966201007,
+   "nodes": 75558,
+   "edges": 204270
+  },
+  "bike": {
+   "build_topology_s": 1.1409050000365824,
+   "customize_s": 0.007618041010573506,
+   "nodes": 74879,
+   "edges": 202328
+  },
+  "car": {
+   "build_topology_s": 0.6514167080167681,
+   "customize_s": 0.005114624975249171,
+   "nodes": 50621,
+   "edges": 125112
+  }
+ },
+ "precompute_seconds_per_mode": {
+  "walk": 1.1688928329385817,
+  "bike": 1.1485230410471559,
+  "car": 0.6565313329920173
+ },
+ "precompute_seconds": 2.973947206977755,
+ "N": {
+  "10000": {
+   "sampling_seconds": 0.11386733397375792,
+   "per_agent_us": 11.386733397375792,
+   "mean_path_nodes": 57.7893,
+   "per_mode_seconds": {
+    "walk": 0.04753374995198101,
+    "bike": 0.006141541991382837,
+    "car": 0.06019204203039408
+   }
+  },
+  "100000": {
+   "sampling_seconds": 1.1140178330242634,
+   "per_agent_us": 11.140178330242634,
+   "mean_path_nodes": 57.12684,
+   "per_mode_seconds": {
+    "walk": 0.4685639590024948,
+    "bike": 0.055544041097164154,
+    "car": 0.5899098329246044
+   }
+  },
+  "1000000": {
+   "sampling_seconds": 10.218517584144138,
+   "per_agent_us": 10.218517584144138,
+   "mean_path_nodes": 57.334654,
+   "per_mode_seconds": {
+    "walk": 4.582390292081982,
+    "bike": 0.5374322920106351,
+    "car": 5.098695000051521
+   }
+  }
+ },
+ "peak_rss_GB": 0.396214272
+}

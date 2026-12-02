@@ -1,0 +1,49 @@
+{
+ "city": "TwinCities",
+ "bbox": [
+  -93.778,
+  44.775,
+  -92.974,
+  45.257
+ ],
+ "seed": 2015,
+ "walk": {
+  "nodes": 621904,
+  "undirected_edges": 880389,
+  "alpha": 0.20781908389029452,
+  "dead_end_share": 0.14234672875556356,
+  "mean_degree": 2.831269777972163,
+  "n_pairs": 399,
+  "circuity_median": 1.2993822275738771,
+  "R3_share_alt_within_10pct": 0.38847117794486213,
+  "alt_ratio_median": 1.2109771592537504,
+  "no_alt_share": 0.39598997493734334,
+  "seconds": 21.8
+ },
+ "bike": {
+  "nodes": 619636,
+  "undirected_edges": 876796,
+  "alpha": 0.2075105687474935,
+  "dead_end_share": 0.14503192196709036,
+  "mean_degree": 2.8300356983777575,
+  "n_pairs": 395,
+  "circuity_median": 1.287290266996974,
+  "R3_share_alt_within_10pct": 0.38734177215189874,
+  "alt_ratio_median": 1.204033132299972,
+  "no_alt_share": 0.3670886075949367,
+  "seconds": 21.1
+ },
+ "car": {
+  "nodes": 345278,
+  "undirected_edges": 438040,
+  "alpha": 0.1343318596309324,
+  "dead_end_share": 0.2174276959435585,
+  "mean_degree": 2.537317755547704,
+  "n_pairs": 396,
+  "circuity_median": 1.3583756971859957,
+  "R3_share_alt_within_10pct": 0.05303030303030303,
+  "alt_ratio_median": Infinity,
+  "no_alt_share": 0.6818181818181818,
+  "seconds": 10.1
+ }
+}

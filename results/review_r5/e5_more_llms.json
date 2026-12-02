@@ -1,0 +1,134 @@
+{
+ "conc": {
+  "city": "conc",
+  "models": {
+   "claude-haiku-5-5": {
+    "n_answered": 300,
+    "parse_failures": 0,
+    "mean_tokens_in": 13938.0,
+    "mean_tokens_out": 2129.68,
+    "usd_per_decision_list": 0.0024586400000000002,
+    "usd_per_decision_batch": 0.0012293200000000001,
+    "ll": [
+     -2.879670044441772,
+     -3.0645362278630004,
+     -2.6997059759814257
+    ],
+    "top1": 0.30333333333333334,
+    "engine_ll_same_trips": -2.2735654292539698,
+    "model_minus_engine": [
+     -0.6061046151878025,
+     -0.7704940509994357,
+     -0.42704294703926965
+    ],
+    "latency_note": "batch runs: per-call latency not observed",
+    "n_with_sonnet": 300,
+    "model_minus_sonnet": [
+     -0.6318884320289645,
+     -0.7467447209432746,
+     -0.5202960698039035
+    ],
+    "sonnet_ll_same_trips": -2.247781612412808
+   },
+   "claude-opus-5-5": {
+    "n_answered": 300,
+    "parse_failures": 0,
+    "mean_tokens_in": 13938.0,
+    "mean_tokens_out": 723.6466666666666,
+    "usd_per_decision_list": 0.07022493333333334,
+    "usd_per_decision_batch": 0.03511246666666667,
+    "ll": [
+     -2.117342553873376,
+     -2.2527583262965574,
+     -1.9847631236587935
+    ],
+    "top1": 0.41333333333333333,
+    "engine_ll_same_trips": -2.2735654292539698,
+    "model_minus_engine": [
+     0.15622287538059376,
+     0.024570456557672187,
+     0.30657481023171834
+    ],
+    "latency_note": "batch runs: per-call latency not observed",
+    "n_with_sonnet": 300,
+    "model_minus_sonnet": [
+     0.13043905853943175,
+     0.04058604916942979,
+     0.22071133385771366
+    ],
+    "sonnet_ll_same_trips": -2.247781612412808
+   }
+  },
+  "sonnet_ll_all": [
+   -2.247781612412808,
+   -2.425344767640859,
+   -2.0794350825659427
+  ]
+ },
+ "tc": {
+  "city": "tc",
+  "models": {
+   "claude-haiku-5-5": {
+    "n_answered": 300,
+    "parse_failures": 0,
+    "mean_tokens_in": 13959.0,
+    "mean_tokens_out": 2487.9566666666665,
+    "usd_per_decision_list": 0.002639878333333333,
+    "usd_per_decision_batch": 0.0013199391666666666,
+    "ll": [
+     -2.618333479355064,
+     -2.7611489024292015,
+     -2.48205690446403
+    ],
+    "top1": 0.24,
+    "engine_ll_same_trips": -2.0772743957119415,
+    "model_minus_engine": [
+     -0.5410590836431218,
+     -0.6629403222617684,
+     -0.4184557409519141
+    ],
+    "latency_note": "batch runs: per-call latency not observed",
+    "n_with_sonnet": 298,
+    "model_minus_sonnet": [
+     -0.6137684159078975,
+     -0.739085405928765,
+     -0.48837682350186395
+    ],
+    "sonnet_ll_same_trips": -1.9935565861562057
+   },
+   "claude-opus-5-5": {
+    "n_answered": 300,
+    "parse_failures": 0,
+    "mean_tokens_in": 13959.0,
+    "mean_tokens_out": 605.95,
+    "usd_per_decision_list": 0.067955,
+    "usd_per_decision_batch": 0.0339775,
+    "ll": [
+     -2.088282291224455,
+     -2.1929498327972854,
+     -1.9890447788519856
+    ],
+    "top1": 0.3233333333333333,
+    "engine_ll_same_trips": -2.0772743957119415,
+    "model_minus_engine": [
+     -0.01100789551251386,
+     -0.11489425928819504,
+     0.09896760038559034
+    ],
+    "latency_note": "batch runs: per-call latency not observed",
+    "n_with_sonnet": 298,
+    "model_minus_sonnet": [
+     -0.09184256260333835,
+     -0.16991956512580259,
+     -0.009199550677447304
+    ],
+    "sonnet_ll_same_trips": -1.9935565861562057
+   }
+  },
+  "sonnet_ll_all": [
+   -1.9935565861562057,
+   -2.15499207344517,
+   -1.843083922334089
+  ]
+ }
+}
