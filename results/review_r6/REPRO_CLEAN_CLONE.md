@@ -17,6 +17,25 @@ Only change to existing code: `leer_vias` in `red_concepcion.py` and `red_tc.py`
 
 Files: `results/barrido/res_refit_clean_conc_strict.json` (this file was not in the repository before), `results/barrido/us_walk_spmode_conc_strict_reproduced_clean_clone.json`.
 
+## Twin Cities and Seattle (strict rule), added after the Concepción run
+
+Same procedure from a clean clone: `twin_cities/run_eod_e2b.py` or `seattle/run_eod_e2c.py` (stage 1 and 2; about 1 h 50 min for Twin Cities and about 1 h for Seattle on 14 cores, with the prepared survey parquet files and the OSM roads shapefile supplied locally), `barrido/refit_clean.py <city> strict` (Twin Cities about 35 min, Seattle about 16 min), `barrido/us_walk_spmode.py <city> strict`. Walking trips dropped in the clean clone: 942 fit and 934 test (Twin Cities), 3,996 and 4,128 (Seattle), as in the paper. Selected parameters (rival and PI, every mode) are identical to the stored ones.
+
+| Quantity | Paper | Reproduced | Difference |
+|---|---|---|---|
+| Twin Cities K1 cleaned, all trips | +0.022 | +0.0224 | 0.0000 against stored file |
+| Twin Cities panel A: PI − plain SP (all / walk / bike / car) | +0.005 / −0.052 / −0.133 / +0.014 | +0.005 / −0.052 / −0.133 / +0.014 | 0 |
+| Twin Cities panel A: penalised − plain SP; K1 | −0.061; +0.066 | −0.061; +0.066 | 0 |
+| Twin Cities panel B: PI − plain SP (all / walk / bike / car) | +0.000 / −0.036 / −0.008 / +0.004 | +0.000 / −0.036 / −0.008 / +0.004 | 0 |
+| Twin Cities panel B: penalised − plain SP; K1 | −0.134; +0.134 | −0.134; +0.134 | 0 |
+| Seattle K1 cleaned, all trips | +0.019 | +0.0193 | 0.0000 against stored file |
+| Seattle panel A: PI − plain SP (all / walk / bike / car) | −0.002 / −0.008 / −0.102 / +0.004 | −0.002 / −0.008 / −0.102 / +0.004 | 0 |
+| Seattle panel A: penalised − plain SP; K1 | +0.007; −0.008 | +0.007; −0.008 | 0 |
+| Seattle panel B: PI − plain SP (all / walk / bike / car) | −0.006 / +0.001 / +0.019 / −0.009 | −0.006 / +0.001 / +0.019 / −0.009 | 0 |
+| Seattle panel B: penalised − plain SP; K1 | −0.000; −0.006 | −0.000; −0.006 | 0 |
+
+Against the stored JSON files in `results/barrido/` the largest absolute difference over the 24 contrasts per city and panel (point estimates) is 0 for both cities. Files: `res_refit_clean_{tc,seattle}_strict_reproduced_clean_clone.json` and `us_walk_spmode_{tc,seattle}_strict_reproduced_clean_clone.json` in `results/barrido/`.
+
 ## F_opt for bike and car (Concepción, panel A, theta = 32 bike, 1 car)
 
 `r6_fopt_bc.py`; results `r6_fopt_bc_conc.json`. F_opt = c* − log p*/theta; c* equals the stored plain-SP matrices (max difference 7e-6 km for car, 0 for bike).
