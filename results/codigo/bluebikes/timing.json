@@ -1,0 +1,17 @@
+{
+ "stations": 288,
+ "nodes": 35827,
+ "Euclidean": 0.001,
+ "SP (Dijkstra, all station pairs)": 1.277,
+ "SP + log-degree penalty": 1.157,
+ "PI old, naive solve (theta=16)": 0.229,
+ "PI stable (theta=16)": 0.233,
+ "PI old, naive solve (theta=32)": 0.217,
+ "PI stable (theta=32)": 1.639,
+ "PI old, naive solve (theta=64)": 0.238,
+ "PI stable (theta=64)": 12.382,
+ "PI old, naive solve (theta=128)": 0.26,
+ "PI stable (theta=128)": 12.434,
+ "PI old, naive solve (theta=256)": 0.267,
+ "PI stable (theta=256)": 12.779
+}

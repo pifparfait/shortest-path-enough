@@ -1,0 +1,138 @@
+[
+ {
+  "candidates": 348,
+  "share_sp_low_threshold": 0.2,
+  "X10": {
+   "share_with_gain": 0.6005747126436781,
+   "mean_gain_km": 0.10838647251897655,
+   "mean_gain_km_among_positive": 0.18047125567753033,
+   "b_detour": 0.1652647501582244,
+   "se_detour": 0.08409820763296137,
+   "b_takeup": 0.19512208790787794,
+   "se_takeup": 0.08146392727412259,
+   "mean_detour": 0.09041575661635683,
+   "mean_obs_gain_km": 0.05632007589259682,
+   "b_detour_CI": [
+    -0.06267875177320589,
+    0.31443998299861436
+   ],
+   "b_takeup_CI": [
+    0.020571625705617574,
+    0.3323919953780575
+   ],
+   "perm_placebo": {
+    "reps": 1000,
+    "real": 0.1652647501582244,
+    "p_upper": 0.0,
+    "pct": 100.0,
+    "placebo_mean": -0.03330232036629416,
+    "placebo_sd": 0.04976202791081321
+   }
+  },
+  "X20": {
+   "share_with_gain": 0.6436781609195402,
+   "mean_gain_km": 0.19587285677012162,
+   "mean_gain_km_among_positive": 0.3043024739107247,
+   "b_detour": 0.0665014640724125,
+   "se_detour": 0.03619145887227199,
+   "b_takeup": 0.06763291126425286,
+   "se_takeup": 0.039246483704759624,
+   "mean_detour": 0.09041575661635683,
+   "mean_obs_gain_km": 0.05632007589259682,
+   "b_detour_CI": [
+    0.005902743744522968,
+    0.1525142135470814
+   ],
+   "b_takeup_CI": [
+    0.005981101934525633,
+    0.144530332086495
+   ],
+   "perm_placebo": {
+    "reps": 1000,
+    "real": 0.0665014640724125,
+    "p_upper": 0.003,
+    "pct": 99.7,
+    "placebo_mean": -0.0004395183800361615,
+    "placebo_sd": 0.0231307433643613
+   }
+  },
+  "city": "boston",
+  "mode": "bike",
+  "sample": "commute"
+ },
+ {
+  "candidates": 348,
+  "share_sp_low_threshold": 0.2,
+  "X10": {
+   "share_with_gain": 0.6005747126436781,
+   "mean_gain_km": 0.10838647251897655,
+   "mean_gain_km_among_positive": 0.18047125567753033,
+   "b_detour": 0.1652647501582244,
+   "se_detour": 0.08409820763296137,
+   "b_takeup": 0.19512208790787794,
+   "se_takeup": 0.08146392727412259,
+   "mean_detour": 0.09041575661635683,
+   "mean_obs_gain_km": 0.05632007589259682,
+   "b_detour_CI": [
+    -0.06267875177320589,
+    0.31443998299861436
+   ],
+   "b_takeup_CI": [
+    0.020571625705617574,
+    0.3323919953780575
+   ],
+   "perm_placebo": {
+    "reps": 1000,
+    "real": 0.1652647501582244,
+    "p_upper": 0.0,
+    "pct": 100.0,
+    "placebo_mean": -0.03330232036629416,
+    "placebo_sd": 0.04976202791081321
+   }
+  },
+  "X20": {
+   "share_with_gain": 0.6436781609195402,
+   "mean_gain_km": 0.19587285677012162,
+   "mean_gain_km_among_positive": 0.3043024739107247,
+   "b_detour": 0.0665014640724125,
+   "se_detour": 0.03619145887227199,
+   "b_takeup": 0.06763291126425286,
+   "se_takeup": 0.039246483704759624,
+   "mean_detour": 0.09041575661635683,
+   "mean_obs_gain_km": 0.05632007589259682,
+   "b_detour_CI": [
+    0.005902743744522968,
+    0.1525142135470814
+   ],
+   "b_takeup_CI": [
+    0.005981101934525633,
+    0.144530332086495
+   ],
+   "perm_placebo": {
+    "reps": 1000,
+    "real": 0.0665014640724125,
+    "p_upper": 0.003,
+    "pct": 99.7,
+    "placebo_mean": -0.0004395183800361615,
+    "placebo_sd": 0.0231307433643613
+   }
+  },
+  "city": "boston",
+  "mode": "bike",
+  "sample": "commute_no_charles"
+ },
+ {
+  "candidates": 27,
+  "note": "fewer than 30 candidate trips: not estimated",
+  "city": "concepcion",
+  "mode": "bike",
+  "sample": "commute"
+ },
+ {
+  "candidates": 4,
+  "note": "fewer than 30 candidate trips: not estimated",
+  "city": "concepcion",
+  "mode": "walk",
+  "sample": "commute"
+ }
+]

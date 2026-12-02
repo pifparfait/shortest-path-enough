@@ -1,0 +1,44 @@
+{
+ "2.0": {
+  "n_shifts": 30,
+  "leisure": {
+   "real_gain": 0.021393070206935715,
+   "real_lambda": 2.0,
+   "placebo_mean": 0.0059839369545842585,
+   "placebo_p95": 0.052272229684644816,
+   "placebo_max": 0.06684420599752641,
+   "share_placebo_ge_real": 0.3333333333333333,
+   "placebo_lambda_mean": 1.3166666666666667
+  },
+  "work": {
+   "real_gain": 0.05455976450431718,
+   "real_lambda": 2.0,
+   "placebo_mean": 0.0028633960930119955,
+   "placebo_p95": 0.024429267866997235,
+   "placebo_max": 0.031232795113569054,
+   "share_placebo_ge_real": 0.0,
+   "placebo_lambda_mean": 0.7166666666666667
+  }
+ },
+ "0.25": {
+  "n_shifts": 30,
+  "leisure": {
+   "real_gain": -0.0021364794835599978,
+   "real_lambda": 2.0,
+   "placebo_mean": -0.0029694051990332604,
+   "placebo_p95": 0.034525559200489546,
+   "placebo_max": 0.04262100446042116,
+   "share_placebo_ge_real": 0.43333333333333335,
+   "placebo_lambda_mean": 1.25
+  },
+  "work": {
+   "real_gain": 0.04000062644065834,
+   "real_lambda": 2.0,
+   "placebo_mean": -0.0027560757670916512,
+   "placebo_p95": 0.017317663010928352,
+   "placebo_max": 0.03949221363234497,
+   "share_placebo_ge_real": 0.0,
+   "placebo_lambda_mean": 0.7166666666666667
+  }
+ }
+}

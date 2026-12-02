@@ -1,0 +1,10 @@
+{
+ "classes": [
+  10
+ ],
+ "km_weighted_mean_canopy": 0.4572296418667986,
+ "share_km_gt_0.5": 0.47847752425337925,
+ "corr_with_osm_green": null,
+ "edges": 191896,
+ "s": 5
+}

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "When is the shortest path enough? An exact path-sum decision engine for agent-based travel demand"
+type: software
+authors:
+  - family-names: "Atchade-Adelomou"
+    given-names: "Parfait"
+    affiliation: "MIT Media Lab City Science"
+license: MIT
+repository-code: "https://github.com/pifparfait/shortest-path-enough"

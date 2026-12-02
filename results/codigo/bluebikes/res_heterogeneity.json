@@ -1,0 +1,569 @@
+{
+  "groups": {
+    "member": {
+      "trips_fit": 233100,
+      "trips_test": 252861,
+      "models": {
+        "SP + road type": {
+          "group_params": {
+            "mult": {
+              "ciclov\u00eda": 0.8,
+              "arterial": 1.5,
+              "peatonal": 1.5,
+              "contrasentido": 4.0
+            },
+            "theta_or_lambda": null,
+            "beta": 0.7663
+          },
+          "pooled_params": {
+            "mult": {
+              "ciclov\u00eda": 0.8,
+              "arterial": 1.0,
+              "peatonal": 1.5,
+              "contrasentido": 4.0
+            },
+            "theta_or_lambda": null,
+            "beta": 0.7663
+          },
+          "test_LL_group": -5.009655061126938,
+          "test_LL_pooled": -5.009603411936474,
+          "group_minus_pooled": {
+            "gain": -5.1649190462582785e-05,
+            "CI95": [
+              -0.001636389450154708,
+              0.0015728259265440207
+            ]
+          }
+        },
+        "SP + log-degree penalty + road type": {
+          "group_params": {
+            "mult": {
+              "ciclov\u00eda": 0.8,
+              "arterial": 1.5,
+              "peatonal": 1.5,
+              "contrasentido": 4.0
+            },
+            "theta_or_lambda": 0.007812,
+            "beta": 0.6306
+          },
+          "pooled_params": {
+            "mult": {
+              "ciclov\u00eda": 0.8,
+              "arterial": 1.5,
+              "peatonal": 1.5,
+              "contrasentido": 4.0
+            },
+            "theta_or_lambda": 0.003906,
+            "beta": 0.6306
+          },
+          "test_LL_group": -5.006560910167005,
+          "test_LL_pooled": -5.008229697984435,
+          "group_minus_pooled": {
+            "gain": 0.0016687878174292475,
+            "CI95": [
+              -0.0003318201334421491,
+              0.0035023748520872336
+            ]
+          }
+        },
+        "PI + road type": {
+          "group_params": {
+            "mult": {
+              "ciclov\u00eda": 0.8,
+              "arterial": 1.5,
+              "peatonal": 1.5,
+              "contrasentido": 4.0
+            },
+            "theta_or_lambda": 128.0,
+            "beta": 0.6306
+          },
+          "pooled_params": {
+            "mult": {
+              "ciclov\u00eda": 0.8,
+              "arterial": 1.5,
+              "peatonal": 1.5,
+              "contrasentido": 4.0
+            },
+            "theta_or_lambda": 256.0,
+            "beta": 0.6306
+          },
+          "test_LL_group": -5.00651816746771,
+          "test_LL_pooled": -5.008275831685706,
+          "group_minus_pooled": {
+            "gain": 0.0017576642179955757,
+            "CI95": [
+              -0.000171556950915064,
+              0.0035552243226592097
+            ]
+          }
+        }
+      },
+      "PI - SP (both group-fitted)": {
+        "gain": 0.003136893659226795,
+        "CI95": [
+          0.0022638565795437527,
+          0.004098519362320478
+        ]
+      },
+      "PI - SP log-degree (both group-fitted)": {
+        "gain": 4.274269929477248e-05,
+        "CI95": [
+          -4.204848553111184e-05,
+          0.000131093167436957
+        ]
+      }
+    },
+    "casual": {
+      "trips_fit": 104952,
+      "trips_test": 117786,
+      "models": {
+        "SP + road type": {
+          "group_params": {
+            "mult": {
+              "ciclov\u00eda": 0.8,
+              "arterial": 1.5,
+              "peatonal": 1.5,
+              "contrasentido": 4.0
+            },
+            "theta_or_lambda": null,
+            "beta": 0.5189
+          },
+          "pooled_params": {
+            "mult": {
+              "ciclov\u00eda": 0.8,
+              "arterial": 1.0,
+              "peatonal": 1.5,
+              "contrasentido": 4.0
+            },
+            "theta_or_lambda": null,
+            "beta": 0.7663
+          },
+          "test_LL_group": -5.123003853966194,
+          "test_LL_pooled": -5.1492571491399035,
+          "group_minus_pooled": {
+            "gain": 0.026253295173708332,
+            "CI95": [
+              0.0184129379908655,
+              0.03389353702841593
+            ]
+          }
+        },
+        "SP + log-degree penalty + road type": {
+          "group_params": {
+            "mult": {
+              "ciclov\u00eda": 0.8,
+              "arterial": 1.5,
+              "peatonal": 1.5,
+              "contrasentido": 4.0
+            },
+            "theta_or_lambda": 0.003906,
+            "beta": 0.5189
+          },
+          "pooled_params": {
+            "mult": {
+              "ciclov\u00eda": 0.8,
+              "arterial": 1.5,
+              "peatonal": 1.5,
+              "contrasentido": 4.0
+            },
+            "theta_or_lambda": 0.003906,
+            "beta": 0.6306
+          },
+          "test_LL_group": -5.120503379060477,
+          "test_LL_pooled": -5.1357510180561565,
+          "group_minus_pooled": {
+            "gain": 0.015247638995680188,
+            "CI95": [
+              0.011121204444626852,
+              0.01941645721305419
+            ]
+          }
+        },
+        "PI + road type": {
+          "group_params": {
+            "mult": {
+              "ciclov\u00eda": 0.8,
+              "arterial": 1.5,
+              "peatonal": 1.5,
+              "contrasentido": 4.0
+            },
+            "theta_or_lambda": 256.0,
+            "beta": 0.5189
+          },
+          "pooled_params": {
+            "mult": {
+              "ciclov\u00eda": 0.8,
+              "arterial": 1.5,
+              "peatonal": 1.5,
+              "contrasentido": 4.0
+            },
+            "theta_or_lambda": 256.0,
+            "beta": 0.6306
+          },
+          "test_LL_group": -5.120521955516982,
+          "test_LL_pooled": -5.13568897395789,
+          "group_minus_pooled": {
+            "gain": 0.015167018440909879,
+            "CI95": [
+              0.011042726205215573,
+              0.019335049502561506
+            ]
+          }
+        }
+      },
+      "PI - SP (both group-fitted)": {
+        "gain": 0.0024818984492139735,
+        "CI95": [
+          0.0006378210673726302,
+          0.0043207460292377245
+        ]
+      },
+      "PI - SP log-degree (both group-fitted)": {
+        "gain": -1.8576456504812152e-05,
+        "CI95": [
+          -3.517169719197079e-05,
+          -4.078984293671266e-06
+        ]
+      }
+    },
+    "classic bike": {
+      "trips_fit": 262309,
+      "trips_test": 252115,
+      "models": {
+        "SP + road type": {
+          "group_params": {
+            "mult": {
+              "ciclov\u00eda": 0.8,
+              "arterial": 1.5,
+              "peatonal": 1.5,
+              "contrasentido": 4.0
+            },
+            "theta_or_lambda": null,
+            "beta": 0.7663
+          },
+          "pooled_params": {
+            "mult": {
+              "ciclov\u00eda": 0.8,
+              "arterial": 1.0,
+              "peatonal": 1.5,
+              "contrasentido": 4.0
+            },
+            "theta_or_lambda": null,
+            "beta": 0.7663
+          },
+          "test_LL_group": -4.965722864711892,
+          "test_LL_pooled": -4.967386118775586,
+          "group_minus_pooled": {
+            "gain": 0.0016632540636939807,
+            "CI95": [
+              -3.216463674546337e-05,
+              0.00340235524876017
+            ]
+          }
+        },
+        "SP + log-degree penalty + road type": {
+          "group_params": {
+            "mult": {
+              "ciclov\u00eda": 0.8,
+              "arterial": 1.5,
+              "peatonal": 1.5,
+              "contrasentido": 4.0
+            },
+            "theta_or_lambda": 0.007812,
+            "beta": 0.6306
+          },
+          "pooled_params": {
+            "mult": {
+              "ciclov\u00eda": 0.8,
+              "arterial": 1.5,
+              "peatonal": 1.5,
+              "contrasentido": 4.0
+            },
+            "theta_or_lambda": 0.003906,
+            "beta": 0.6306
+          },
+          "test_LL_group": -4.962714248636442,
+          "test_LL_pooled": -4.966759128472172,
+          "group_minus_pooled": {
+            "gain": 0.004044879835731359,
+            "CI95": [
+              0.0020367966370775413,
+              0.006066650170791237
+            ]
+          }
+        },
+        "PI + road type": {
+          "group_params": {
+            "mult": {
+              "ciclov\u00eda": 0.8,
+              "arterial": 1.5,
+              "peatonal": 1.5,
+              "contrasentido": 4.0
+            },
+            "theta_or_lambda": 128.0,
+            "beta": 0.6306
+          },
+          "pooled_params": {
+            "mult": {
+              "ciclov\u00eda": 0.8,
+              "arterial": 1.5,
+              "peatonal": 1.5,
+              "contrasentido": 4.0
+            },
+            "theta_or_lambda": 256.0,
+            "beta": 0.6306
+          },
+          "test_LL_group": -4.96274781917181,
+          "test_LL_pooled": -4.966825186590255,
+          "group_minus_pooled": {
+            "gain": 0.004077367418444945,
+            "CI95": [
+              0.0021154588701963006,
+              0.006024268089111759
+            ]
+          }
+        }
+      },
+      "PI - SP (both group-fitted)": {
+        "gain": 0.0029750455400819904,
+        "CI95": [
+          0.0019285024185798482,
+          0.00407142772070445
+        ]
+      },
+      "PI - SP log-degree (both group-fitted)": {
+        "gain": -3.357053536860729e-05,
+        "CI95": [
+          -0.000123822358626531,
+          5.0912714511487685e-05
+        ]
+      }
+    },
+    "electric bike": {
+      "trips_fit": 75743,
+      "trips_test": 118532,
+      "models": {
+        "SP + road type": {
+          "group_params": {
+            "mult": {
+              "ciclov\u00eda": 0.8,
+              "arterial": 1.5,
+              "peatonal": 1.5,
+              "contrasentido": 4.0
+            },
+            "theta_or_lambda": null,
+            "beta": 0.5189
+          },
+          "pooled_params": {
+            "mult": {
+              "ciclov\u00eda": 0.8,
+              "arterial": 1.0,
+              "peatonal": 1.5,
+              "contrasentido": 4.0
+            },
+            "theta_or_lambda": null,
+            "beta": 0.7663
+          },
+          "test_LL_group": -5.215713241586155,
+          "test_LL_pooled": -5.254745029859705,
+          "group_minus_pooled": {
+            "gain": 0.039031788273550715,
+            "CI95": [
+              0.03182101780966269,
+              0.046453243412584826
+            ]
+          }
+        },
+        "SP + log-degree penalty + road type": {
+          "group_params": {
+            "mult": {
+              "ciclov\u00eda": 0.8,
+              "arterial": 1.5,
+              "peatonal": 1.5,
+              "contrasentido": 4.0
+            },
+            "theta_or_lambda": 0.007812,
+            "beta": 0.427
+          },
+          "pooled_params": {
+            "mult": {
+              "ciclov\u00eda": 0.8,
+              "arterial": 1.5,
+              "peatonal": 1.5,
+              "contrasentido": 4.0
+            },
+            "theta_or_lambda": 0.003906,
+            "beta": 0.6306
+          },
+          "test_LL_group": -5.21293073023316,
+          "test_LL_pooled": -5.239695081021854,
+          "group_minus_pooled": {
+            "gain": 0.02676435078869469,
+            "CI95": [
+              0.02076654476699372,
+              0.03277569212568531
+            ]
+          }
+        },
+        "PI + road type": {
+          "group_params": {
+            "mult": {
+              "ciclov\u00eda": 0.8,
+              "arterial": 1.5,
+              "peatonal": 1.5,
+              "contrasentido": 4.0
+            },
+            "theta_or_lambda": 128.0,
+            "beta": 0.427
+          },
+          "pooled_params": {
+            "mult": {
+              "ciclov\u00eda": 0.8,
+              "arterial": 1.5,
+              "peatonal": 1.5,
+              "contrasentido": 4.0
+            },
+            "theta_or_lambda": 256.0,
+            "beta": 0.6306
+          },
+          "test_LL_group": -5.21302902223083,
+          "test_LL_pooled": -5.239590494577716,
+          "group_minus_pooled": {
+            "gain": 0.026561472346885766,
+            "CI95": [
+              0.02052654747260324,
+              0.0325867324742899
+            ]
+          }
+        }
+      },
+      "PI - SP (both group-fitted)": {
+        "gain": 0.0026842193553225585,
+        "CI95": [
+          0.001987898010355353,
+          0.0033967740883026096
+        ]
+      },
+      "PI - SP log-degree (both group-fitted)": {
+        "gain": -9.829199767161738e-05,
+        "CI95": [
+          -0.00015162565685065195,
+          -4.9811918429899815e-05
+        ]
+      }
+    }
+  },
+  "where_gain_comes_from": {
+    "PI + road type vs SP + road type": {
+      "total_gain_per_trip": 0.005009971019456649,
+      "by_band": {
+        "0-1 km, same bank": {
+          "test_trips": 60954,
+          "gain_per_trip_in_cell": -0.04648514586596137,
+          "share_of_total_gain": -1.5258811423090295
+        },
+        "0-1 km, crosses river": {
+          "test_trips": 1567,
+          "gain_per_trip_in_cell": -0.045253170129604,
+          "share_of_total_gain": -0.03818759445719102
+        },
+        "1-2 km, same bank": {
+          "test_trips": 113181,
+          "gain_per_trip_in_cell": -0.03154707179533034,
+          "share_of_total_gain": -1.9228122396630452
+        },
+        "1-2 km, crosses river": {
+          "test_trips": 16827,
+          "gain_per_trip_in_cell": -0.012879483238082377,
+          "share_of_total_gain": -0.11671036572714946
+        },
+        "2-3 km, same bank": {
+          "test_trips": 54927,
+          "gain_per_trip_in_cell": 0.0017559490558101915,
+          "share_of_total_gain": 0.05194001709965174
+        },
+        "2-3 km, crosses river": {
+          "test_trips": 29266,
+          "gain_per_trip_in_cell": 0.016304078074348007,
+          "share_of_total_gain": 0.2569590462442981
+        },
+        "3-5 km, same bank": {
+          "test_trips": 34576,
+          "gain_per_trip_in_cell": 0.05826601024437962,
+          "share_of_total_gain": 1.0849115367339832
+        },
+        "3-5 km, crosses river": {
+          "test_trips": 41436,
+          "gain_per_trip_in_cell": 0.07507237701099954,
+          "share_of_total_gain": 1.675183121357867
+        },
+        "5-100 km, same bank": {
+          "test_trips": 7995,
+          "gain_per_trip_in_cell": 0.18446171176117926,
+          "share_of_total_gain": 0.794198384967644
+        },
+        "5-100 km, crosses river": {
+          "test_trips": 9918,
+          "gain_per_trip_in_cell": 0.13862372375373186,
+          "share_of_total_gain": 0.7403992357529708
+        }
+      }
+    },
+    "PI + road type vs SP + log-degree penalty + road type": {
+      "total_gain_per_trip": -1.4099157058729918e-05,
+      "by_band": {
+        "0-1 km, same bank": {
+          "test_trips": 60954,
+          "gain_per_trip_in_cell": -0.0006419939963706336,
+          "share_of_total_gain": 7.488236284959809
+        },
+        "0-1 km, crosses river": {
+          "test_trips": 1567,
+          "gain_per_trip_in_cell": -0.0008162126817863716,
+          "share_of_total_gain": 0.24474774382754066
+        },
+        "1-2 km, same bank": {
+          "test_trips": 113181,
+          "gain_per_trip_in_cell": -0.00025697922996494423,
+          "share_of_total_gain": 5.565675894121848
+        },
+        "1-2 km, crosses river": {
+          "test_trips": 16827,
+          "gain_per_trip_in_cell": -0.0004940263474393565,
+          "share_of_total_gain": 1.590754528899682
+        },
+        "2-3 km, same bank": {
+          "test_trips": 54927,
+          "gain_per_trip_in_cell": 6.54405890415386e-05,
+          "share_of_total_gain": -0.6878273513740056
+        },
+        "2-3 km, crosses river": {
+          "test_trips": 29266,
+          "gain_per_trip_in_cell": -2.6165857379551674e-05,
+          "share_of_total_gain": 0.14653612416840495
+        },
+        "3-5 km, same bank": {
+          "test_trips": 34576,
+          "gain_per_trip_in_cell": 0.0005473210278254163,
+          "share_of_total_gain": -3.621289502215303
+        },
+        "3-5 km, crosses river": {
+          "test_trips": 41436,
+          "gain_per_trip_in_cell": 0.0006275976096887478,
+          "share_of_total_gain": -4.976287547699467
+        },
+        "5-100 km, same bank": {
+          "test_trips": 7995,
+          "gain_per_trip_in_cell": 0.0010962541081917525,
+          "share_of_total_gain": -1.6771660562256951
+        },
+        "5-100 km, crosses river": {
+          "test_trips": 9918,
+          "gain_per_trip_in_cell": 0.0016193689630419376,
+          "share_of_total_gain": -3.073380118462813
+        }
+      }
+    }
+  },
+  "seconds": 179
+}

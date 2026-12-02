@@ -1,0 +1,25 @@
+{
+ "n": 50,
+ "leisure": {
+  "real_PI2_gain_mean_of_directions": 0.0198,
+  "placebo_mean": 0.021338925578889962,
+  "placebo_p5_p95": [
+   0.01747811898661583,
+   0.024275867942237184
+  ],
+  "placebo_max": 0.026060736755197614,
+  "real_above_p95": false,
+  "placebo_lambda_all_2.0": true
+ },
+ "work": {
+  "real_PI2_gain_mean_of_directions": 0.0575,
+  "placebo_mean": 0.049090208193736655,
+  "placebo_p5_p95": [
+   0.04600109623204847,
+   0.05244658884910163
+  ],
+  "placebo_max": 0.05473413650441003,
+  "real_above_p95": true,
+  "placebo_lambda_all_2.0": true
+ }
+}

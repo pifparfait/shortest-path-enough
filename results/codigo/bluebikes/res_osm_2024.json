@@ -1,0 +1,188 @@
+{
+  "red": {
+    "vias_osm_usadas": 30280,
+    "nodos": 35539,
+    "aristas_dirigidas": 91428,
+    "km_red": 2282.048870128191,
+    "aristas_puente": 954,
+    "km_por_tipo": {
+      "arterial": 193.86270862087383,
+      "ciclovía": 318.85942606596313,
+      "contrasentido": 360.85327279298076,
+      "peatonal": 241.8202275217534,
+      "tranquila": 1166.6532351266203
+    }
+  },
+  "resultado": {
+    "etiqueta": "Julio 2024 → agosto 2026",
+    "estaciones": 225,
+    "viajes": {
+      "ajuste": 352158,
+      "prueba": 273489
+    },
+    "dist_estacion_a_nodo_m": {
+      "mediana": 15.972742836300233,
+      "p95": 39.97947099719647
+    },
+    "B_destinos": {
+      "Sin distancia": {
+        "theta": null,
+        "beta": 0.0,
+        "multiplicadores": null,
+        "loglik_por_viaje_ajuste": -5.1809682868995655,
+        "loglik_por_viaje_prueba": -5.208167184037763,
+        "cruce_observado": 0.2617655554702383,
+        "cruce_predicho": 0.5032552750151604,
+        "error_cruce_rio_por_origen": 0.24702198974910075
+      },
+      "Euclídea": {
+        "theta": null,
+        "beta": 0.6306,
+        "multiplicadores": null,
+        "loglik_por_viaje_ajuste": -4.9028955926464866,
+        "loglik_por_viaje_prueba": -4.901068906430365,
+        "cruce_observado": 0.2617655554702383,
+        "cruce_predicho": 0.3342578455807606,
+        "error_cruce_rio_por_origen": 0.0879361189371333
+      },
+      "Camino más corto": {
+        "theta": null,
+        "beta": 0.6306,
+        "multiplicadores": null,
+        "loglik_por_viaje_ajuste": -4.8840344688855,
+        "loglik_por_viaje_prueba": -4.876249140569566,
+        "cruce_observado": 0.2617655554702383,
+        "cruce_predicho": 0.28857503101382154,
+        "error_cruce_rio_por_origen": 0.06284543920502607
+      },
+      "Integral de caminos": {
+        "theta": 64.0,
+        "beta": 0.427,
+        "multiplicadores": null,
+        "loglik_por_viaje_ajuste": -4.881781753213515,
+        "loglik_por_viaje_prueba": -4.876615711429778,
+        "cruce_observado": 0.2617655554702383,
+        "cruce_predicho": 0.3143502311668428,
+        "error_cruce_rio_por_origen": 0.07362991922248072
+      },
+      "Camino más corto + tipo de vía": {
+        "theta": null,
+        "beta": 0.6306,
+        "multiplicadores": {
+          "ciclovía": 0.8,
+          "arterial": 1.5,
+          "peatonal": 1.5,
+          "contrasentido": 4.0
+        },
+        "loglik_por_viaje_ajuste": -4.872818623349929,
+        "loglik_por_viaje_prueba": -4.870782237079507,
+        "cruce_observado": 0.2617655554702383,
+        "cruce_predicho": 0.312126264974693,
+        "error_cruce_rio_por_origen": 0.07057000932786216
+      },
+      "Integral de caminos + tipo de vía": {
+        "theta": 64.0,
+        "beta": 0.427,
+        "multiplicadores": {
+          "ciclovía": 1.0,
+          "arterial": 1.5,
+          "peatonal": 1.5,
+          "contrasentido": 4.0
+        },
+        "loglik_por_viaje_ajuste": -4.874685078150409,
+        "loglik_por_viaje_prueba": -4.868127865935311,
+        "cruce_observado": 0.2617655554702383,
+        "cruce_predicho": 0.30006326575172515,
+        "error_cruce_rio_por_origen": 0.06437465578409901
+      }
+    },
+    "bootstrap": {
+      "Integral de caminos − Euclídea": {
+        "mejora_LL_por_viaje": 0.024453195000586698,
+        "IC95": [
+          0.02132143002532771,
+          0.028427875032422688
+        ]
+      },
+      "Integral de caminos − Camino más corto": {
+        "mejora_LL_por_viaje": -0.0003665708602121223,
+        "IC95": [
+          -0.0038028139695183965,
+          0.002675966009260234
+        ]
+      },
+      "Camino más corto − Euclídea": {
+        "mejora_LL_por_viaje": 0.024819765860798818,
+        "IC95": [
+          0.020418111934960907,
+          0.03043756579534721
+        ]
+      },
+      "Integral de caminos + tipo de vía − Camino más corto + tipo de vía": {
+        "mejora_LL_por_viaje": 0.002654371144196848,
+        "IC95": [
+          0.0006855278246477131,
+          0.004732357319950886
+        ]
+      },
+      "Integral de caminos + tipo de vía − Integral de caminos": {
+        "mejora_LL_por_viaje": 0.008487845494467128,
+        "IC95": [
+          0.006062380523146553,
+          0.011098929793034748
+        ]
+      }
+    },
+    "A_tiempos": {
+      "Euclídea": {
+        "theta": null,
+        "min_por_km": 5.137013951210555,
+        "todos": {
+          "R2": 0.8405347770330217,
+          "MAE_min": 1.3125749823222277
+        },
+        "cruzan_rio": {
+          "R2": 0.7512195192922356,
+          "MAE_min": 2.0550516652045676
+        },
+        "misma_orilla": {
+          "R2": 0.8229212020769655,
+          "MAE_min": 1.1583660161662432
+        }
+      },
+      "Camino más corto": {
+        "theta": null,
+        "min_por_km": 4.55862634289249,
+        "todos": {
+          "R2": 0.8737627653456642,
+          "MAE_min": 1.0946961541552174
+        },
+        "cruzan_rio": {
+          "R2": 0.825053389755876,
+          "MAE_min": 1.6430358506427687
+        },
+        "misma_orilla": {
+          "R2": 0.8513088496944301,
+          "MAE_min": 0.9808085403794301
+        }
+      },
+      "Integral de caminos (longitud esperada)": {
+        "theta": 64.0,
+        "min_por_km": 4.411749273988788,
+        "todos": {
+          "R2": 0.8567675363752552,
+          "MAE_min": 1.111693183309406
+        },
+        "cruzan_rio": {
+          "R2": 0.7671365056884597,
+          "MAE_min": 1.6756655808034386
+        },
+        "misma_orilla": {
+          "R2": 0.8445869931241583,
+          "MAE_min": 0.9945587299815983
+        }
+      }
+    },
+    "segundos": 53
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "enmienda": 1,
+  "excluidos": [
+    "Concord Avenue and Blanchard Road",
+    "Fawcett Street and Concord Avenue"
+  ],
+  "cruces": 17,
+  "brazos": 128,
+  "modelos": {
+    "Camino más corto": {
+      "error_reparto_ponderado": 0.27598256774663266,
+      "spearman_volumen": 0.4828730516623075
+    },
+    "Camino más corto + tipo de vía": {
+      "error_reparto_ponderado": 0.283831679357618,
+      "spearman_volumen": 0.514426046753286
+    },
+    "Integral de caminos": {
+      "error_reparto_ponderado": 0.2631838212576066,
+      "spearman_volumen": 0.4129967638703916
+    },
+    "Integral de caminos + tipo de vía": {
+      "error_reparto_ponderado": 0.2951564909406262,
+      "spearman_volumen": 0.5263322045779978
+    }
+  },
+  "bootstrap": {
+    "Integral de caminos mejor que Camino más corto": {
+      "reduccion_error": 0.012798746489026028,
+      "IC95": [
+        -0.017089830946146977,
+        0.04390155772067538
+      ]
+    },
+    "Integral de caminos + tipo de vía mejor que Camino más corto + tipo de vía": {
+      "reduccion_error": -0.01132481158300812,
+      "IC95": [
+        -0.03249096484289941,
+        0.009177354483701107
+      ]
+    },
+    "Camino más corto + tipo de vía mejor que Camino más corto": {
+      "reduccion_error": -0.007849111610985436,
+      "IC95": [
+        -0.05303787511150441,
+        0.03347601131350815
+      ]
+    },
+    "Integral de caminos + tipo de vía mejor que Integral de caminos": {
+      "reduccion_error": -0.03197266968301959,
+      "IC95": [
+        -0.06433542120159606,
+        -0.00361599338356977
+      ]
+    }
+  }
+}

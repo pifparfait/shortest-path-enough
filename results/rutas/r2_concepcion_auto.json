@@ -1,0 +1,83 @@
+{
+  "ciudad": "concepcion",
+  "modo": "auto",
+  "red": {
+    "modo": "auto",
+    "vias_usadas": 34800,
+    "nodos": 48939,
+    "aristas_dirigidas": 112828,
+    "km_aristas_dirigidas": 10716.843219153609,
+    "aristas_puente": 763,
+    "km_por_tipo_dirigido": {
+      "arterial": 843.6769947995465,
+      "autopista": 440.8798216783356,
+      "tranquila": 9432.286402675727
+    }
+  },
+  "trozos_gps_del_modo": 164,
+  "rutas": 83,
+  "pasos": {
+    "ajuste": 827,
+    "prueba": 879
+  },
+  "km_medios": 1.2312875897150717,
+  "modelos": {
+    "Camino más corto + desvío": {
+      "epsilon": 0.2556,
+      "multiplicadores": null,
+      "LL_por_paso_ajuste": -0.3821169100266824,
+      "LL_por_paso_prueba": -0.2639442834704759
+    },
+    "Camino más corto + desvío + tipo de vía": {
+      "epsilon": 0.2556,
+      "multiplicadores": {
+        "autopista": 0.4,
+        "arterial": 1.0
+      },
+      "LL_por_paso_ajuste": -0.3739740946072125,
+      "LL_por_paso_prueba": -0.25887242211800543
+    },
+    "Integral de caminos": {
+      "theta": 8.0,
+      "multiplicadores": null,
+      "LL_por_paso_ajuste": -0.44324567730551956,
+      "LL_por_paso_prueba": -0.33698153817067733
+    },
+    "Integral de caminos + tipo de vía": {
+      "theta": 8.0,
+      "multiplicadores": {
+        "autopista": 1.0,
+        "arterial": 0.6
+      },
+      "LL_por_paso_ajuste": -0.43768199547640124,
+      "LL_por_paso_prueba": -0.3241369643012658
+    }
+  },
+  "bootstrap": {
+    "Integral de caminos − Camino más corto + desvío": {
+      "mejora_LL_por_paso": -0.07303725470020145,
+      "IC95": [
+        -0.10453358160453616,
+        -0.03522599709644772
+      ],
+      "razon_verosimilitud_por_ruta_mediana": 0.8327230757739027
+    },
+    "Integral de caminos + tipo de vía − Camino más corto + desvío + tipo de vía": {
+      "mejora_LL_por_paso": -0.06526454218326033,
+      "IC95": [
+        -0.09650136796793063,
+        -0.03722702101324168
+      ],
+      "razon_verosimilitud_por_ruta_mediana": 0.7907661237688829
+    },
+    "Integral de caminos + tipo de vía − Integral de caminos": {
+      "mejora_LL_por_paso": 0.012844573869411575,
+      "IC95": [
+        0.0035449126550447666,
+        0.021243178725930074
+      ],
+      "razon_verosimilitud_por_ruta_mediana": 1.0
+    }
+  },
+  "segundos": 14
+}

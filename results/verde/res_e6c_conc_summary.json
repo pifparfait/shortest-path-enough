@@ -1,0 +1,24 @@
+{
+ "leisure": {
+  "real_gain_theta05_2": 0.08258621134436625,
+  "real_lambda": 4.0,
+  "real_gain_theta_free4": 0.07933896517022933,
+  "placebo_n": 30,
+  "placebo_mean": 0.024693800534214046,
+  "placebo_p95": 0.06431704903419097,
+  "placebo_max": 0.07941081587552493,
+  "share_placebo_ge_real": 0.0,
+  "placebo_lambda_mean": 2.658333333333333
+ },
+ "work": {
+  "real_gain_theta05_2": 0.15142840268781732,
+  "real_lambda": 4.0,
+  "real_gain_theta_free4": 0.1050733471109852,
+  "placebo_n": 30,
+  "placebo_mean": 0.11268384231905017,
+  "placebo_p95": 0.15196497256840935,
+  "placebo_max": 0.1561191407864355,
+  "share_placebo_ge_real": 0.06666666666666667,
+  "placebo_lambda_mean": 3.3583333333333334
+ }
+}

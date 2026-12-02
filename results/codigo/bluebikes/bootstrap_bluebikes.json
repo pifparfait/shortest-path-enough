@@ -1,0 +1,54 @@
+{
+  "Julio 2026 → agosto 2026": {
+    "Integral de caminos − Euclídea": {
+      "mejora_LL_por_viaje": 0.007968772115456293,
+      "IC95": [
+        0.00519894620794106,
+        0.010685331615653153
+      ],
+      "mejora_total_nats": 2953.6014782775283
+    },
+    "Camino más corto − Euclídea": {
+      "mejora_LL_por_viaje": 0.00407669357017453,
+      "IC95": [
+        0.0004259548121497141,
+        0.007588845276389392
+      ],
+      "mejora_total_nats": 1511.014241704479
+    },
+    "Integral de caminos − Camino más corto": {
+      "mejora_LL_por_viaje": 0.0038920785452817622,
+      "IC95": [
+        0.0025562815807406193,
+        0.00520378581051188
+      ],
+      "mejora_total_nats": 1442.5872365730493
+    }
+  },
+  "Julio 2024 → agosto 2026": {
+    "Integral de caminos − Euclídea": {
+      "mejora_LL_por_viaje": 0.008792742196605467,
+      "IC95": [
+        0.006252733297591556,
+        0.011702861015924132
+      ],
+      "mejora_total_nats": 2404.7182706074327
+    },
+    "Camino más corto − Euclídea": {
+      "mejora_LL_por_viaje": 0.0024810853153590206,
+      "IC95": [
+        0.00012098963777696805,
+        0.005064135315240478
+      ],
+      "mejora_total_nats": 678.5495418122232
+    },
+    "Integral de caminos − Camino más corto": {
+      "mejora_LL_por_viaje": 0.006311656881246447,
+      "IC95": [
+        0.0044631212642439015,
+        0.0082531487981351
+      ],
+      "mejora_total_nats": 1726.1687287952095
+    }
+  }
+}

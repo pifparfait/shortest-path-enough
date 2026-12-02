@@ -1,0 +1,378 @@
+{
+  "arquetipos": {
+    "paseante": {
+      "n_train": 240,
+      "n_test_vistos": 98,
+      "n_test_nuevos": 100,
+      "modelos": {
+        "B0": {
+          "parametros": {
+            "epsilon": 0.232
+          },
+          "ic95": null,
+          "n_parametros": 1,
+          "aic_entrenamiento": 8009.37435514724,
+          "segundos_ajuste": 0.005536333192139864,
+          "pasos_entrenamiento": 3507,
+          "prueba_destinos_vistos": {
+            "loglik_por_paso": -1.130016422701818,
+            "acierto_siguiente_paso": 0.5036075036075036,
+            "correlacion_flujos": 0.8011174853222433,
+            "zona_insegura_observada": 0.05390835579514825,
+            "zona_insegura_predicha": 0.07398279265288024,
+            "segundos": 0.0829007918946445,
+            "pasos": 1386
+          },
+          "prueba_destinos_nuevos": {
+            "loglik_por_paso": -1.2053085316836063,
+            "acierto_siguiente_paso": 0.5010060362173038,
+            "correlacion_flujos": 0.8098697904503543,
+            "zona_insegura_observada": 0.04085480829666876,
+            "zona_insegura_predicha": 0.053509743238598,
+            "segundos": 0.0832939581014216,
+            "pasos": 1491
+          }
+        },
+        "M0": {
+          "parametros": {
+            "paso": 1.034
+          },
+          "ic95": {
+            "paso": [
+              0.969,
+              1.104
+            ]
+          },
+          "n_parametros": 1,
+          "aic_entrenamiento": 7109.54191597563,
+          "segundos_ajuste": 0.28396274987608194,
+          "pasos_entrenamiento": 3507,
+          "prueba_destinos_vistos": {
+            "loglik_por_paso": -0.9921073265146052,
+            "acierto_siguiente_paso": 0.6002886002886003,
+            "correlacion_flujos": 0.8518930746208075,
+            "zona_insegura_observada": 0.05390835579514825,
+            "zona_insegura_predicha": 0.07800827119319484,
+            "segundos": 0.10109512507915497,
+            "pasos": 1386
+          },
+          "prueba_destinos_nuevos": {
+            "loglik_por_paso": -1.1243357822673827,
+            "acierto_siguiente_paso": 0.5560026827632462,
+            "correlacion_flujos": 0.8524506542407064,
+            "zona_insegura_observada": 0.04085480829666876,
+            "zona_insegura_predicha": 0.0642312600667023,
+            "segundos": 0.09227016707882285,
+            "pasos": 1491
+          }
+        },
+        "M1": {
+          "parametros": {
+            "paso": 0.471,
+            "seguridad": 0.817,
+            "verde": 0.616
+          },
+          "ic95": {
+            "paso": [
+              0.35,
+              0.633
+            ],
+            "seguridad": [
+              0.638,
+              1.045
+            ],
+            "verde": [
+              0.482,
+              0.788
+            ]
+          },
+          "n_parametros": 3,
+          "aic_entrenamiento": 6993.6320141852275,
+          "segundos_ajuste": 1.3542404999025166,
+          "pasos_entrenamiento": 3507,
+          "prueba_destinos_vistos": {
+            "loglik_por_paso": -0.9826569206833662,
+            "acierto_siguiente_paso": 0.6154401154401155,
+            "correlacion_flujos": 0.8762682852460759,
+            "zona_insegura_observada": 0.05390835579514825,
+            "zona_insegura_predicha": 0.04591255952619029,
+            "segundos": 0.09960237517952919,
+            "pasos": 1386
+          },
+          "prueba_destinos_nuevos": {
+            "loglik_por_paso": -1.1190580874955505,
+            "acierto_siguiente_paso": 0.5647216633132126,
+            "correlacion_flujos": 0.8771387558667789,
+            "zona_insegura_observada": 0.04085480829666876,
+            "zona_insegura_predicha": 0.038906362857664044,
+            "segundos": 0.09712179191410542,
+            "pasos": 1491
+          }
+        },
+        "M2": {
+          "parametros": {
+            "paso": 0.001,
+            "seguridad": 0.807,
+            "verde": 0.575,
+            "rumbo": 1.158
+          },
+          "ic95": {
+            "paso": [
+              0.0,
+              440400.165
+            ],
+            "seguridad": [
+              0.629,
+              1.036
+            ],
+            "verde": [
+              0.445,
+              0.743
+            ],
+            "rumbo": [
+              0.887,
+              1.512
+            ]
+          },
+          "n_parametros": 4,
+          "aic_entrenamiento": 6981.275603108032,
+          "segundos_ajuste": 4.162768458016217,
+          "pasos_entrenamiento": 3507,
+          "prueba_destinos_vistos": {
+            "loglik_por_paso": -0.9794863847727877,
+            "acierto_siguiente_paso": 0.6132756132756133,
+            "correlacion_flujos": 0.8768728195187863,
+            "zona_insegura_observada": 0.05390835579514825,
+            "zona_insegura_predicha": 0.04650423230827301,
+            "segundos": 0.10434899991378188,
+            "pasos": 1386
+          },
+          "prueba_destinos_nuevos": {
+            "loglik_por_paso": -1.1177393416140584,
+            "acierto_siguiente_paso": 0.568075117370892,
+            "correlacion_flujos": 0.8780487612630403,
+            "zona_insegura_observada": 0.04085480829666876,
+            "zona_insegura_predicha": 0.03952048733504785,
+            "segundos": 0.09436958283185959,
+            "pasos": 1491
+          }
+        }
+      }
+    },
+    "commuter": {
+      "n_train": 260,
+      "n_test_vistos": 102,
+      "n_test_nuevos": 100,
+      "modelos": {
+        "B0": {
+          "parametros": {
+            "epsilon": 0.019
+          },
+          "ic95": null,
+          "n_parametros": 1,
+          "aic_entrenamiento": 4116.464784204138,
+          "segundos_ajuste": 0.009496874641627073,
+          "pasos_entrenamiento": 3166,
+          "prueba_destinos_vistos": {
+            "loglik_por_paso": -0.6864400678616611,
+            "acierto_siguiente_paso": 0.6096214511041009,
+            "correlacion_flujos": 0.7686766586798052,
+            "zona_insegura_observada": 0.08175182481751825,
+            "zona_insegura_predicha": 0.0745674815477576,
+            "segundos": 0.08641483401879668,
+            "pasos": 1268
+          },
+          "prueba_destinos_nuevos": {
+            "loglik_por_paso": -0.6582285209357862,
+            "acierto_siguiente_paso": 0.601119104716227,
+            "correlacion_flujos": 0.6807233341242377,
+            "zona_insegura_observada": 0.0843819393042191,
+            "zona_insegura_predicha": 0.0697533126087636,
+            "segundos": 0.08189912512898445,
+            "pasos": 1251
+          }
+        },
+        "M0": {
+          "parametros": {
+            "paso": 3.822
+          },
+          "ic95": {
+            "paso": [
+              3.523,
+              4.146
+            ]
+          },
+          "n_parametros": 1,
+          "aic_entrenamiento": 3127.553721270343,
+          "segundos_ajuste": 0.3358078342862427,
+          "pasos_entrenamiento": 3166,
+          "prueba_destinos_vistos": {
+            "loglik_por_paso": -0.5127286851962921,
+            "acierto_siguiente_paso": 0.7949526813880127,
+            "correlacion_flujos": 0.8850768058564108,
+            "zona_insegura_observada": 0.08175182481751825,
+            "zona_insegura_predicha": 0.07304693367279363,
+            "segundos": 0.10048079071566463,
+            "pasos": 1268
+          },
+          "prueba_destinos_nuevos": {
+            "loglik_por_paso": -0.5133811215139972,
+            "acierto_siguiente_paso": 0.7785771382893685,
+            "correlacion_flujos": 0.8781302228169319,
+            "zona_insegura_observada": 0.0843819393042191,
+            "zona_insegura_predicha": 0.07676773957562523,
+            "segundos": 0.08977774996310472,
+            "pasos": 1251
+          }
+        },
+        "M1": {
+          "parametros": {
+            "paso": 3.746,
+            "seguridad": 0.105,
+            "verde": 0.078
+          },
+          "ic95": {
+            "paso": [
+              3.39,
+              4.139
+            ],
+            "seguridad": [
+              0.009,
+              1.242
+            ],
+            "verde": [
+              0.004,
+              1.68
+            ]
+          },
+          "n_parametros": 3,
+          "aic_entrenamiento": 3130.4182375756013,
+          "segundos_ajuste": 2.0455343746580184,
+          "pasos_entrenamiento": 3166,
+          "prueba_destinos_vistos": {
+            "loglik_por_paso": -0.5133080707270391,
+            "acierto_siguiente_paso": 0.7847003154574133,
+            "correlacion_flujos": 0.8841901346641997,
+            "zona_insegura_observada": 0.08175182481751825,
+            "zona_insegura_predicha": 0.06975859581195608,
+            "segundos": 0.10180604225024581,
+            "pasos": 1268
+          },
+          "prueba_destinos_nuevos": {
+            "loglik_por_paso": -0.5147022649917768,
+            "acierto_siguiente_paso": 0.7753796962430056,
+            "correlacion_flujos": 0.8753796425511421,
+            "zona_insegura_observada": 0.0843819393042191,
+            "zona_insegura_predicha": 0.07417098158768451,
+            "segundos": 0.08829312492161989,
+            "pasos": 1251
+          }
+        },
+        "M2": {
+          "parametros": {
+            "paso": 0.001,
+            "seguridad": 0.054,
+            "verde": 0.001,
+            "rumbo": 9.928
+          },
+          "ic95": {
+            "paso": [
+              0.0,
+              68773259.258
+            ],
+            "seguridad": [
+              0.0,
+              8.038
+            ],
+            "verde": [
+              0.0,
+              2.9339583384883296e+29
+            ],
+            "rumbo": [
+              9.086,
+              10.847
+            ]
+          },
+          "n_parametros": 4,
+          "aic_entrenamiento": 3045.5614684070006,
+          "segundos_ajuste": 4.7826725002378225,
+          "pasos_entrenamiento": 3166,
+          "prueba_destinos_vistos": {
+            "loglik_por_paso": -0.49470267834896153,
+            "acierto_siguiente_paso": 0.7965299684542587,
+            "correlacion_flujos": 0.900233061293868,
+            "zona_insegura_observada": 0.08175182481751825,
+            "zona_insegura_predicha": 0.07151403483516498,
+            "segundos": 0.1034468337893486,
+            "pasos": 1268
+          },
+          "prueba_destinos_nuevos": {
+            "loglik_por_paso": -0.49919955397590804,
+            "acierto_siguiente_paso": 0.7849720223820943,
+            "correlacion_flujos": 0.9014292376714025,
+            "zona_insegura_observada": 0.0843819393042191,
+            "zona_insegura_predicha": 0.07719955295515415,
+            "segundos": 0.08945420803502202,
+            "pasos": 1251
+          }
+        }
+      }
+    }
+  },
+  "recuperacion": {
+    "verdadero": {
+      "paso": 0.8,
+      "seguridad": 1.5,
+      "verde": 0.7,
+      "rumbo": 1.2
+    },
+    "estimado": {
+      "paso": 0.989,
+      "seguridad": 1.551,
+      "verde": 0.67,
+      "rumbo": 0.896
+    },
+    "ic95": {
+      "paso": [
+        0.629,
+        1.554
+      ],
+      "seguridad": [
+        1.412,
+        1.705
+      ],
+      "verde": [
+        0.566,
+        0.794
+      ],
+      "rumbo": [
+        0.296,
+        2.716
+      ]
+    },
+    "trayectorias": 1000
+  },
+  "accesibilidad": {
+    "paseante": {
+      "F_antes": 20.86644501881995,
+      "F_despues": 20.499017051318443,
+      "mejora_media_pct": 1.6462929652543787,
+      "mejora_max_pct": 10.311249805489942,
+      "pares_con_mejora_1pct": 20,
+      "pares_od": 60
+    },
+    "commuter": {
+      "F_antes": 20.348261945816844,
+      "F_despues": 20.318578913872464,
+      "mejora_media_pct": 0.13948178953860965,
+      "mejora_max_pct": 1.0314562504215914,
+      "pares_con_mejora_1pct": 1,
+      "pares_od": 60
+    },
+    "camino_mas_corto": {
+      "mejora_media_pct": 0.0,
+      "distancia_media_pasos": 11.75
+    },
+    "celdas_intervenidas": 12
+  }
+}

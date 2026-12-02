@@ -1,0 +1,24 @@
+{
+ "trees": 5103,
+ "polygons": 6781,
+ "edges": 191896,
+ "km_weighted_mean_g": 0.23165779163554748,
+ "km_share_g_gt_0.5": 0.23860359484325316,
+ "corr_tree_poly": 0.09080274552138277,
+ "mean_g_by_kind": {
+  "arterial": 0.10204316382001406,
+  "peatonal": 0.1625421007527391,
+  "tranquila": 0.25890819612844274
+ },
+ "cells": 1318,
+ "trips": 8553,
+ "blocks": 99,
+ "by_group": {
+  "other": 6834,
+  "work": 1078,
+  "leisure": 641
+ },
+ "leisure13": 332,
+ "gcell_mean": 0.10729135053110773,
+ "gcell_q75": 0.12666666666666668
+}

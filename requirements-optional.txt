@@ -1,0 +1,3 @@
+# Only needed for the steps named. These ran in separate environments.
+anthropic==2.8.0      # LLM comparison (code/llm_costo, code/review_r5); needs an API key
+pyroutingkit==0.2.1   # contraction hierarchies baseline (code/review_r5/f2_cch.py)

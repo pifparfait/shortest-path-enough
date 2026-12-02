@@ -1,0 +1,713 @@
+{
+  "label": "July 2026 -> August 2026",
+  "stations": 288,
+  "trips": {
+    "fit": 338052,
+    "test": 370647
+  },
+  "network": {
+    "nodes": 35827,
+    "nodes_merged": 29153,
+    "edges": 93516,
+    "edges_merged": 79356
+  },
+  "models": {
+    "SP": {
+      "spec": {
+        "kind": "sp",
+        "net": "base",
+        "mult": null,
+        "param": null
+      },
+      "ll_fit": -5.04601648621399,
+      "beta": 0.6306,
+      "ll_test": -5.073161892970107,
+      "cross_obs": 0.2671382744228336,
+      "cross_pred": 0.2886175388021455,
+      "cross_err": 0.0594507772199991
+    },
+    "SP + log-degree penalty": {
+      "spec": {
+        "kind": "sp_logdeg",
+        "net": "base",
+        "mult": null,
+        "param": 0.007812
+      },
+      "ll_fit": -5.044530801045026,
+      "beta": 0.5189,
+      "ll_test": -5.07044073055873,
+      "cross_obs": 0.2671382744228336,
+      "cross_pred": 0.29788747450016656,
+      "cross_err": 0.06278731576782867
+    },
+    "SP + per-intersection cost": {
+      "spec": {
+        "kind": "sp_step",
+        "net": "base",
+        "mult": null,
+        "param": 0.01
+      },
+      "ll_fit": -5.044666049094815,
+      "beta": 0.5189,
+      "ll_test": -5.070553540640481,
+      "cross_obs": 0.2671382744228336,
+      "cross_pred": 0.2937062419568572,
+      "cross_err": 0.06177928225154698
+    },
+    "PI (stable F)": {
+      "spec": {
+        "kind": "pi",
+        "net": "base",
+        "mult": null,
+        "param": 128.0
+      },
+      "ll_fit": -5.044527623288743,
+      "beta": 0.5189,
+      "ll_test": -5.070385464433557,
+      "cross_obs": 0.2671382744228336,
+      "cross_pred": 0.2989158652336296,
+      "cross_err": 0.0631083667526367,
+      "pairs_clamped_old": 0.36043595679012347,
+      "trips_clamped_old": 0.06734979643704117
+    },
+    "SP, chains merged": {
+      "spec": {
+        "kind": "sp",
+        "net": "contracted",
+        "mult": null,
+        "param": null
+      },
+      "ll_fit": -5.04601648621399,
+      "beta": 0.6306,
+      "ll_test": -5.073161892970107,
+      "cross_obs": 0.2671382744228336,
+      "cross_pred": 0.2886175388021455,
+      "cross_err": 0.05945077721999912
+    },
+    "PI (stable F), chains merged": {
+      "spec": {
+        "kind": "pi",
+        "net": "contracted",
+        "mult": null,
+        "param": 128.0
+      },
+      "ll_fit": -5.044926762167108,
+      "beta": 0.5189,
+      "ll_test": -5.070739943378602,
+      "cross_obs": 0.2671382744228336,
+      "cross_pred": 0.30435438456930314,
+      "cross_err": 0.0649969342597516,
+      "pairs_clamped_old": 0.34384645061728397,
+      "trips_clamped_old": 0.06130361233194927
+    },
+    "SP + road type": {
+      "spec": {
+        "kind": "sp",
+        "net": "base",
+        "mult": {
+          "ciclovía": 0.8,
+          "arterial": 1.0,
+          "peatonal": 1.5,
+          "contrasentido": 4.0
+        },
+        "param": null
+      },
+      "ll_fit": -5.038096700944252,
+      "beta": 0.7663,
+      "ll_test": -5.068215499390326,
+      "cross_obs": 0.2671382744228336,
+      "cross_pred": 0.2815528590161074,
+      "cross_err": 0.05520324327179846
+    },
+    "SP + log-degree penalty + road type": {
+      "spec": {
+        "kind": "sp_logdeg",
+        "net": "base",
+        "mult": {
+          "ciclovía": 0.8,
+          "arterial": 1.5,
+          "peatonal": 1.5,
+          "contrasentido": 4.0
+        },
+        "param": 0.003906
+      },
+      "ll_fit": -5.034346486419772,
+      "beta": 0.6306,
+      "ll_test": -5.063191429213809,
+      "cross_obs": 0.2671382744228336,
+      "cross_pred": 0.2936854618259355,
+      "cross_err": 0.05779928240930891
+    },
+    "SP + per-intersection cost + road type": {
+      "spec": {
+        "kind": "sp_step",
+        "net": "base",
+        "mult": {
+          "ciclovía": 0.8,
+          "arterial": 1.5,
+          "peatonal": 1.5,
+          "contrasentido": 4.0
+        },
+        "param": 0.005
+      },
+      "ll_fit": -5.034301444736097,
+      "beta": 0.6306,
+      "ll_test": -5.063112500188687,
+      "cross_obs": 0.2671382744228336,
+      "cross_pred": 0.2904431609297265,
+      "cross_err": 0.056690027136046955
+    },
+    "PI (stable F) + road type": {
+      "spec": {
+        "kind": "pi",
+        "net": "base",
+        "mult": {
+          "ciclovía": 0.8,
+          "arterial": 1.5,
+          "peatonal": 1.5,
+          "contrasentido": 4.0
+        },
+        "param": 256.0
+      },
+      "ll_fit": -5.034363288983849,
+      "beta": 0.6306,
+      "ll_test": -5.063205528370869,
+      "cross_obs": 0.2671382744228336,
+      "cross_pred": 0.2937836860097636,
+      "cross_err": 0.057828637119031384,
+      "pairs_clamped_old": 0.7558232060185185,
+      "trips_clamped_old": 0.3356616942805419
+    },
+    "SP, chains merged + road type": {
+      "spec": {
+        "kind": "sp",
+        "net": "contracted",
+        "mult": {
+          "ciclovía": 0.8,
+          "arterial": 1.5,
+          "peatonal": 1.5,
+          "contrasentido": 4.0
+        },
+        "param": null
+      },
+      "ll_fit": -5.038538780454613,
+      "beta": 0.6306,
+      "ll_test": -5.0665056112545015,
+      "cross_obs": 0.2671382744228336,
+      "cross_pred": 0.31055139587145986,
+      "cross_err": 0.06535559429018495
+    },
+    "PI (stable F), chains merged + road type": {
+      "spec": {
+        "kind": "pi",
+        "net": "contracted",
+        "mult": {
+          "ciclovía": 0.8,
+          "arterial": 1.5,
+          "peatonal": 1.5,
+          "contrasentido": 4.0
+        },
+        "param": 64.0
+      },
+      "ll_fit": -5.035019115586205,
+      "beta": 0.5189,
+      "ll_test": -5.0623666352106005,
+      "cross_obs": 0.2671382744228336,
+      "cross_pred": 0.3008517526066099,
+      "cross_err": 0.060786137722049334,
+      "pairs_clamped_old": 0.0032913773148148147,
+      "trips_clamped_old": 7.014760675251655e-05
+    }
+  },
+  "bootstrap": {
+    "PI (stable F) - SP": {
+      "gain_LL_per_trip": 0.002776428536549329,
+      "CI95": [
+        0.0013950692709674944,
+        0.004309387305734543
+      ]
+    },
+    "PI (stable F) - SP + log-degree penalty": {
+      "gain_LL_per_trip": 5.5266125172626376e-05,
+      "CI95": [
+        -9.859766402478835e-05,
+        0.00021477158956292666
+      ]
+    },
+    "PI (stable F) - SP + per-intersection cost": {
+      "gain_LL_per_trip": 0.00016807620692348005,
+      "CI95": [
+        -0.00037700095815872196,
+        0.000764885243416746
+      ]
+    },
+    "PI (stable F), chains merged - SP, chains merged": {
+      "gain_LL_per_trip": 0.0024219495915058374,
+      "CI95": [
+        0.0006193140010683215,
+        0.004405219920357274
+      ]
+    },
+    "PI (stable F), chains merged - SP + log-degree penalty": {
+      "gain_LL_per_trip": -0.00029921281987083483,
+      "CI95": [
+        -0.0009430747760484055,
+        0.00036219174048784437
+      ]
+    },
+    "PI (stable F) + road type - SP + road type": {
+      "gain_LL_per_trip": 0.005009971019456347,
+      "CI95": [
+        0.0031186285636516523,
+        0.007158885776750379
+      ]
+    },
+    "PI (stable F) + road type - SP + log-degree penalty + road type": {
+      "gain_LL_per_trip": -1.4099157058770943e-05,
+      "CI95": [
+        -3.3146101430854104e-05,
+        4.93537083583819e-06
+      ]
+    },
+    "PI (stable F) + road type - SP + per-intersection cost + road type": {
+      "gain_LL_per_trip": -9.30281821811547e-05,
+      "CI95": [
+        -0.00046336789597803917,
+        0.0002791854115063398
+      ]
+    },
+    "PI (stable F), chains merged + road type - SP, chains merged + road type": {
+      "gain_LL_per_trip": 0.004138976043900947,
+      "CI95": [
+        0.00245695793097598,
+        0.005878689547759634
+      ]
+    },
+    "PI (stable F), chains merged + road type - SP + log-degree penalty + road type": {
+      "gain_LL_per_trip": 0.00082479400320974,
+      "CI95": [
+        -0.00037655368624619145,
+        0.0021210009392361234
+      ]
+    }
+  },
+  "pi_profile": {
+    "base": {
+      "2.0": {
+        "ll_fit": -5.050569166234935,
+        "ll_test": -5.07275542579666,
+        "beta": 0.1091,
+        "mult": null,
+        "pairs_clamped_old": 0.0,
+        "trips_clamped_old": 0.0
+      },
+      "4.0": {
+        "ll_fit": -5.049541774467862,
+        "ll_test": -5.072054095681574,
+        "beta": 0.1611,
+        "mult": null,
+        "pairs_clamped_old": 0.0,
+        "trips_clamped_old": 0.0
+      },
+      "8.0": {
+        "ll_fit": -5.048433465593973,
+        "ll_test": -5.071513420599252,
+        "beta": 0.2379,
+        "mult": null,
+        "pairs_clamped_old": 0.0,
+        "trips_clamped_old": 0.0
+      },
+      "16.0": {
+        "ll_fit": -5.048346742469667,
+        "ll_test": -5.071580226437978,
+        "beta": 0.2891,
+        "mult": null,
+        "pairs_clamped_old": 0.0,
+        "trips_clamped_old": 0.0
+      },
+      "32.0": {
+        "ll_fit": -5.046827018567495,
+        "ll_test": -5.071917551497478,
+        "beta": 0.427,
+        "mult": null,
+        "pairs_clamped_old": 0.0,
+        "trips_clamped_old": 0.0
+      },
+      "64.0": {
+        "ll_fit": -5.047284732741368,
+        "ll_test": -5.071944555106724,
+        "beta": 0.427,
+        "mult": null,
+        "pairs_clamped_old": 0.011381172839506173,
+        "trips_clamped_old": 0.0004424695195158736
+      },
+      "128.0": {
+        "ll_fit": -5.044527623288743,
+        "ll_test": -5.070385464433557,
+        "beta": 0.5189,
+        "mult": null,
+        "pairs_clamped_old": 0.36043595679012347,
+        "trips_clamped_old": 0.06734979643704117
+      },
+      "256.0": {
+        "ll_fit": -5.046950226980824,
+        "ll_test": -5.0725720229401015,
+        "beta": 0.5189,
+        "mult": null,
+        "pairs_clamped_old": 0.7643349729938271,
+        "trips_clamped_old": 0.3599111823379118
+      }
+    },
+    "base typed": {
+      "2.0": {
+        "ll_fit": -5.046318318673651,
+        "ll_test": -5.070501009096877,
+        "beta": 0.0897,
+        "mult": {
+          "ciclovía": 1.0,
+          "arterial": 1.5,
+          "peatonal": 1.0,
+          "contrasentido": 4.0
+        },
+        "pairs_clamped_old": 0.0,
+        "trips_clamped_old": 0.0
+      },
+      "4.0": {
+        "ll_fit": -5.045034074474493,
+        "ll_test": -5.069124693303059,
+        "beta": 0.1325,
+        "mult": {
+          "ciclovía": 1.0,
+          "arterial": 1.5,
+          "peatonal": 1.5,
+          "contrasentido": 4.0
+        },
+        "pairs_clamped_old": 0.0,
+        "trips_clamped_old": 0.0
+      },
+      "8.0": {
+        "ll_fit": -5.0424691945588735,
+        "ll_test": -5.066939882155631,
+        "beta": 0.1957,
+        "mult": {
+          "ciclovía": 1.0,
+          "arterial": 1.5,
+          "peatonal": 1.5,
+          "contrasentido": 4.0
+        },
+        "pairs_clamped_old": 0.0,
+        "trips_clamped_old": 0.0
+      },
+      "16.0": {
+        "ll_fit": -5.039521571041322,
+        "ll_test": -5.064455022253126,
+        "beta": 0.2891,
+        "mult": {
+          "ciclovía": 0.8,
+          "arterial": 1.5,
+          "peatonal": 1.5,
+          "contrasentido": 4.0
+        },
+        "pairs_clamped_old": 0.0,
+        "trips_clamped_old": 0.0
+      },
+      "32.0": {
+        "ll_fit": -5.03738105130128,
+        "ll_test": -5.064217751237468,
+        "beta": 0.427,
+        "mult": {
+          "ciclovía": 0.8,
+          "arterial": 1.5,
+          "peatonal": 1.5,
+          "contrasentido": 4.0
+        },
+        "pairs_clamped_old": 0.0,
+        "trips_clamped_old": 0.0
+      },
+      "64.0": {
+        "ll_fit": -5.034698975353702,
+        "ll_test": -5.062464019792034,
+        "beta": 0.5189,
+        "mult": {
+          "ciclovía": 0.8,
+          "arterial": 1.5,
+          "peatonal": 1.5,
+          "contrasentido": 4.0
+        },
+        "pairs_clamped_old": 0.00730613425925926,
+        "trips_clamped_old": 0.00018346297150658174
+      },
+      "128.0": {
+        "ll_fit": -5.0364543027077175,
+        "ll_test": -5.064766416530377,
+        "beta": 0.6306,
+        "mult": {
+          "ciclovía": 0.8,
+          "arterial": 1.0,
+          "peatonal": 1.5,
+          "contrasentido": 4.0
+        },
+        "pairs_clamped_old": 0.29440345293209874,
+        "trips_clamped_old": 0.043057140621669675
+      },
+      "256.0": {
+        "ll_fit": -5.034363288983849,
+        "ll_test": -5.063205528370869,
+        "beta": 0.6306,
+        "mult": {
+          "ciclovía": 0.8,
+          "arterial": 1.5,
+          "peatonal": 1.5,
+          "contrasentido": 4.0
+        },
+        "pairs_clamped_old": 0.7558232060185185,
+        "trips_clamped_old": 0.3356616942805419
+      }
+    },
+    "contracted": {
+      "2.0": {
+        "ll_fit": -5.05357450832641,
+        "ll_test": -5.076336804657717,
+        "beta": 0.1325,
+        "mult": null,
+        "pairs_clamped_old": 0.0,
+        "trips_clamped_old": 0.0
+      },
+      "4.0": {
+        "ll_fit": -5.053112955640187,
+        "ll_test": -5.076211039070925,
+        "beta": 0.1957,
+        "mult": null,
+        "pairs_clamped_old": 0.0,
+        "trips_clamped_old": 0.0
+      },
+      "8.0": {
+        "ll_fit": -5.051201266233749,
+        "ll_test": -5.074077465578908,
+        "beta": 0.2379,
+        "mult": null,
+        "pairs_clamped_old": 0.0,
+        "trips_clamped_old": 0.0
+      },
+      "16.0": {
+        "ll_fit": -5.047596980569648,
+        "ll_test": -5.071706415394019,
+        "beta": 0.3513,
+        "mult": null,
+        "pairs_clamped_old": 0.0,
+        "trips_clamped_old": 0.0
+      },
+      "32.0": {
+        "ll_fit": -5.045223780254656,
+        "ll_test": -5.07016151079889,
+        "beta": 0.427,
+        "mult": null,
+        "pairs_clamped_old": 0.0,
+        "trips_clamped_old": 0.0
+      },
+      "64.0": {
+        "ll_fit": -5.0453999015774,
+        "ll_test": -5.071551253160904,
+        "beta": 0.5189,
+        "mult": null,
+        "pairs_clamped_old": 0.006498360339506173,
+        "trips_clamped_old": 0.00021314080513264643
+      },
+      "128.0": {
+        "ll_fit": -5.044926762167108,
+        "ll_test": -5.070739943378602,
+        "beta": 0.5189,
+        "mult": null,
+        "pairs_clamped_old": 0.34384645061728397,
+        "trips_clamped_old": 0.06130361233194927
+      },
+      "256.0": {
+        "ll_fit": -5.047602290249561,
+        "ll_test": -5.073196916577973,
+        "beta": 0.5189,
+        "mult": null,
+        "pairs_clamped_old": 0.7597294560185185,
+        "trips_clamped_old": 0.3536383675033118
+      }
+    },
+    "contracted typed": {
+      "2.0": {
+        "ll_fit": -5.05020140579179,
+        "ll_test": -5.074940933831913,
+        "beta": 0.1091,
+        "mult": {
+          "ciclovía": 1.0,
+          "arterial": 1.5,
+          "peatonal": 1.0,
+          "contrasentido": 4.0
+        },
+        "pairs_clamped_old": 0.0,
+        "trips_clamped_old": 0.0
+      },
+      "4.0": {
+        "ll_fit": -5.048105908577778,
+        "ll_test": -5.073041840332855,
+        "beta": 0.1611,
+        "mult": {
+          "ciclovía": 1.0,
+          "arterial": 1.5,
+          "peatonal": 1.0,
+          "contrasentido": 4.0
+        },
+        "pairs_clamped_old": 0.0,
+        "trips_clamped_old": 0.0
+      },
+      "8.0": {
+        "ll_fit": -5.045106503832627,
+        "ll_test": -5.0699607034409455,
+        "beta": 0.2379,
+        "mult": {
+          "ciclovía": 0.8,
+          "arterial": 1.5,
+          "peatonal": 1.5,
+          "contrasentido": 4.0
+        },
+        "pairs_clamped_old": 0.0,
+        "trips_clamped_old": 0.0
+      },
+      "16.0": {
+        "ll_fit": -5.041113932337038,
+        "ll_test": -5.066499516003766,
+        "beta": 0.2891,
+        "mult": {
+          "ciclovía": 1.0,
+          "arterial": 1.5,
+          "peatonal": 1.5,
+          "contrasentido": 4.0
+        },
+        "pairs_clamped_old": 0.0,
+        "trips_clamped_old": 0.0
+      },
+      "32.0": {
+        "ll_fit": -5.037051679657835,
+        "ll_test": -5.063469086898748,
+        "beta": 0.427,
+        "mult": {
+          "ciclovía": 0.8,
+          "arterial": 1.5,
+          "peatonal": 1.5,
+          "contrasentido": 4.0
+        },
+        "pairs_clamped_old": 0.0,
+        "trips_clamped_old": 0.0
+      },
+      "64.0": {
+        "ll_fit": -5.035019115586205,
+        "ll_test": -5.0623666352106005,
+        "beta": 0.5189,
+        "mult": {
+          "ciclovía": 0.8,
+          "arterial": 1.5,
+          "peatonal": 1.5,
+          "contrasentido": 4.0
+        },
+        "pairs_clamped_old": 0.0032913773148148147,
+        "trips_clamped_old": 7.014760675251655e-05
+      },
+      "128.0": {
+        "ll_fit": -5.0361036120644425,
+        "ll_test": -5.064821561628932,
+        "beta": 0.6306,
+        "mult": {
+          "ciclovía": 0.8,
+          "arterial": 1.5,
+          "peatonal": 1.0,
+          "contrasentido": 4.0
+        },
+        "pairs_clamped_old": 0.30556761188271603,
+        "trips_clamped_old": 0.045342333810876656
+      },
+      "256.0": {
+        "ll_fit": -5.035059734108484,
+        "ll_test": -5.063515330751763,
+        "beta": 0.6306,
+        "mult": {
+          "ciclovía": 0.8,
+          "arterial": 1.5,
+          "peatonal": 1.5,
+          "contrasentido": 4.0
+        },
+        "pairs_clamped_old": 0.7499638310185185,
+        "trips_clamped_old": 0.3288223026221715
+      }
+    }
+  },
+  "sp_fit_ll": {
+    "base": {
+      "untyped": -5.04601648621399,
+      "typed": -5.038096700944252
+    },
+    "contracted": {
+      "untyped": -5.04601648621399,
+      "typed": -5.038538780454613
+    }
+  },
+  "travel_time": {
+    "base: SP": {
+      "theta": null,
+      "all": {
+        "R2": 0.8795624969402631,
+        "MAE_min": 1.053885534854692
+      },
+      "cross_river": {
+        "R2": 0.8273281273332975,
+        "MAE_min": 1.5494378518842464
+      },
+      "same_bank": {
+        "R2": 0.8657992847295101,
+        "MAE_min": 0.9411353512396812
+      }
+    },
+    "base: PI expected length": {
+      "theta": 256.0,
+      "all": {
+        "R2": 0.8794041906767123,
+        "MAE_min": 1.054364975342601
+      },
+      "cross_river": {
+        "R2": 0.8271085986489692,
+        "MAE_min": 1.5490220373016286
+      },
+      "same_bank": {
+        "R2": 0.8656201186091261,
+        "MAE_min": 0.9418184839919896
+      }
+    },
+    "contracted: SP": {
+      "theta": null,
+      "all": {
+        "R2": 0.8795624969402631,
+        "MAE_min": 1.0538855348546925
+      },
+      "cross_river": {
+        "R2": 0.8273281273332975,
+        "MAE_min": 1.549437851884246
+      },
+      "same_bank": {
+        "R2": 0.8657992847295101,
+        "MAE_min": 0.9411353512396812
+      }
+    },
+    "contracted: PI expected length": {
+      "theta": 256.0,
+      "all": {
+        "R2": 0.8794956738220312,
+        "MAE_min": 1.0539075137382508
+      },
+      "cross_river": {
+        "R2": 0.8272310558424991,
+        "MAE_min": 1.5481234320262116
+      },
+      "same_bank": {
+        "R2": 0.8657252970541531,
+        "MAE_min": 0.9414613932833128
+      }
+    }
+  },
+  "seconds": 237
+}

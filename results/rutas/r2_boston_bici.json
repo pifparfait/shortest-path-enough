@@ -1,0 +1,88 @@
+{
+  "ciudad": "boston",
+  "modo": "bici",
+  "red": {
+    "vias_osm_usadas": 30280,
+    "nodos": 35539,
+    "aristas_dirigidas": 91428,
+    "km_red": 2282.048870128191,
+    "aristas_puente": 954,
+    "km_por_tipo": {
+      "arterial": 193.86270862087383,
+      "ciclovía": 318.85942606596313,
+      "contrasentido": 360.85327279298076,
+      "peatonal": 241.8202275217534,
+      "tranquila": 1166.6532351266203
+    }
+  },
+  "trozos_gps_del_modo": 1390,
+  "rutas": 1296,
+  "pasos": {
+    "ajuste": 25298,
+    "prueba": 24684
+  },
+  "km_medios": 1.6057033357425088,
+  "modelos": {
+    "Camino más corto + desvío": {
+      "epsilon": 0.2991,
+      "multiplicadores": null,
+      "LL_por_paso_ajuste": -0.6310349028537361,
+      "LL_por_paso_prueba": -0.5931054968396533
+    },
+    "Camino más corto + desvío + tipo de vía": {
+      "epsilon": 0.2991,
+      "multiplicadores": {
+        "ciclovía": 1.0,
+        "arterial": 1.0,
+        "peatonal": 1.5,
+        "contrasentido": 2.0
+      },
+      "LL_por_paso_ajuste": -0.6278045992899752,
+      "LL_por_paso_prueba": -0.5951691728934806
+    },
+    "Integral de caminos": {
+      "theta": 16.0,
+      "multiplicadores": null,
+      "LL_por_paso_ajuste": -0.6812027126779421,
+      "LL_por_paso_prueba": -0.654979770577303
+    },
+    "Integral de caminos + tipo de vía": {
+      "theta": 8.0,
+      "multiplicadores": {
+        "ciclovía": 0.8,
+        "arterial": 1.0,
+        "peatonal": 1.5,
+        "contrasentido": 2.0
+      },
+      "LL_por_paso_ajuste": -0.6607903168192093,
+      "LL_por_paso_prueba": -0.6306689648089668
+    }
+  },
+  "bootstrap": {
+    "Integral de caminos − Camino más corto + desvío": {
+      "mejora_LL_por_paso": -0.061874273737649636,
+      "IC95": [
+        -0.09703819075351348,
+        -0.033520518917178214
+      ],
+      "razon_verosimilitud_por_ruta_mediana": 1.015930282414132
+    },
+    "Integral de caminos + tipo de vía − Camino más corto + desvío + tipo de vía": {
+      "mejora_LL_por_paso": -0.03549979191548627,
+      "IC95": [
+        -0.04761441750570425,
+        -0.022319787326808553
+      ],
+      "razon_verosimilitud_por_ruta_mediana": 0.5352579936055859
+    },
+    "Integral de caminos + tipo de vía − Integral de caminos": {
+      "mejora_LL_por_paso": 0.024310805768336104,
+      "IC95": [
+        0.005350346859050344,
+        0.04496049243546273
+      ],
+      "razon_verosimilitud_por_ruta_mediana": 0.5314450421746354
+    }
+  },
+  "segundos": 157
+}

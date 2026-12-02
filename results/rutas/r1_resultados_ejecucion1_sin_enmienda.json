@@ -1,0 +1,52 @@
+{
+  "cruces": 19,
+  "brazos": 205,
+  "modelos": {
+    "Camino más corto": {
+      "error_reparto_ponderado": 0.5557688907844641,
+      "spearman_volumen": -0.11400766988362356
+    },
+    "Camino más corto + tipo de vía": {
+      "error_reparto_ponderado": 0.5823605266768139,
+      "spearman_volumen": -0.10566717730450476
+    },
+    "Integral de caminos": {
+      "error_reparto_ponderado": 0.5450524977813808,
+      "spearman_volumen": -0.19826899935341832
+    },
+    "Integral de caminos + tipo de vía": {
+      "error_reparto_ponderado": 0.5774093471625601,
+      "spearman_volumen": -0.1598057680409855
+    }
+  },
+  "bootstrap": {
+    "Integral de caminos mejor que Camino más corto": {
+      "reduccion_error": 0.010716393003083363,
+      "IC95": [
+        -0.02355667285723928,
+        0.043682689388173435
+      ]
+    },
+    "Integral de caminos + tipo de vía mejor que Camino más corto + tipo de vía": {
+      "reduccion_error": 0.00495117951425397,
+      "IC95": [
+        -0.028492307027216852,
+        0.0336096275863725
+      ]
+    },
+    "Camino más corto + tipo de vía mejor que Camino más corto": {
+      "reduccion_error": -0.026591635892349787,
+      "IC95": [
+        -0.07289869186335814,
+        0.0016783585073572237
+      ]
+    },
+    "Integral de caminos + tipo de vía mejor que Integral de caminos": {
+      "reduccion_error": -0.03235684938117919,
+      "IC95": [
+        -0.07169938538686521,
+        0.0001063039402019593
+      ]
+    }
+  }
+}

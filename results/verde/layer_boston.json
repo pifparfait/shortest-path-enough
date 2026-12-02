@@ -1,0 +1,18 @@
+{
+ "trees": 13689,
+ "polygons": 3545,
+ "relations": 182,
+ "nodes": 35539,
+ "edges": 91428,
+ "km_share_g>0.5": 0.14480540180717402,
+ "mean_g_km_weighted": 0.14943881240267104,
+ "mean_g_by_kind": {
+  "arterial": 0.14929157046818992,
+  "ciclov\u00eda": 0.30385493187408774,
+  "contrasentido": 0.09578072717889421,
+  "peatonal": 0.5242911910644266,
+  "tranquila": 0.046158181353015325
+ },
+ "corr_tree_poly": 0.16058774060772157,
+ "s": 13
+}
