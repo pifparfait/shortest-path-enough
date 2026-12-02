@@ -83,5 +83,69 @@ For completeness, the same test for the panel-A totals (PI − plain SP): Concep
 
 Reading: with only the walking destination impedance varying (panel B), PI and plain SP are statistically equivalent within ±0.01 nats in Concepción (smallest margin 0.0015) and the Twin Cities (0.0039), but **not** in Seattle (90% interval [−0.0152, +0.0009]; equivalence needs a margin of 0.0152). The Seattle point estimate is −0.0062, so a margin of 0.02 would be needed for a claim of equivalence there. The bootstrap treats origin zones as the resampling unit (as in Table 2) and does not include the 50/50 household split.
 
-## Step 4 (rule fixed before running)
-Alternative implausible-walk rule that does not use the network shortest-path distance of the chosen destination: for each walking trip use the straight-line (geodesic, haversine) origin–destination distance between the **recorded trip endpoints** (not zone centroids; the US surveys record the zone only, so the zone-centroid geodesic distance is used there) and the reported duration; drop a walk if the geodesic speed is **> 7 km/h or < 0.5 km/h**. Applied to both halves (fit and test). Results will be appended below.
+## Step 4. Cleaning rule that does not use the network shortest-path distance (geodesic rule)
+
+**Rule (fixed before running).** Drop a walking trip (fit and test halves) if its geodesic origin–destination speed, straight-line (haversine) distance divided by the reported duration, is > 7 km/h or < 0.5 km/h. Concepción: straight line between the recorded trip endpoints; Twin Cities and Seattle: between the origin and destination zone centroids (the surveys record only the zone). Trips without a positive reported duration are kept. Script `r6_geo.py`, results `r6_<city>_geo.json`. Stage 1 (walking: 9 θ for PI, plain SP, 9–11 log-degree and 9–11 per-crossing penalised candidates, same grids and criterion as `barrido/refit_clean.py`) and stage 2 were **refit on the geodesic-cleaned halves**; bike and car stage-1 choices are those of the stored runs (only walking trips are removed). For Twin Cities and Seattle the stage-2 optimiser started at the stored strict-rule parameters (warm start: only the start of L-BFGS changes, not the objective); Concepción started cold.
+
+**Share of walking trips dropped** (all walking trips, both halves):
+
+| City | walking trips | geodesic rule | existing strict rule | existing lenient rule | dropped by geodesic and kept by strict | dropped by strict and kept by geodesic |
+|---|---|---|---|---|---|---|
+| Concepción | 8,553 | **12.5%** | 23.9% | – | 55 | 1,030 |
+| Twin Cities | 5,335 | **21.0%** | 35.2% | 6.5% | 0 | 754 |
+| Seattle | 23,545 | **25.7%** | 34.5% | 4.1% | 0 | 2,067 |
+
+The geodesic rule is milder than the strict rule (which divides the network distance by the reported time and therefore also removes trips whose recorded route is long) and removes almost a subset of it.
+
+**Stage-1 choices on the geodesic-cleaned fit half**: Concepción: SPpen = sp_logdeg 0.003906, PI θ = 256.0, SP* walking = SPpen; Twin Cities: SPpen = sp_step 0.64, PI θ = 2.0, SP* walking = SPpen; Seattle: SPpen = sp_step 0.16, PI θ = 1.0, SP* walking = SPpen. As before, the penalised rival beats plain SP on the fit half, so SP* = SPpen.
+
+**Results** (gain per test trip [95% CI], origin-zone bootstrap). Geodesic rule first, existing strict rule in brackets for comparison.
+
+| City | Panel | PI − plain SP | PI − SP* | PI − plain SP, mode / destination part | by mode (walk, bike, car), PI − plain SP |
+|---|---|---|---|---|---|
+| Concepción | A | +0.012 [+0.005, +0.020] [+0.014] | +0.022 [+0.016, +0.028] [+0.018] | +0.001 / +0.011 | +0.001, -0.005, +0.021 |
+| Concepción | B | +0.001 [-0.000, +0.001] [+0.001] | -0.000 [-0.000, +0.000] [-0.000] | +0.000 / +0.001 | -0.001, -0.001, +0.002 |
+| Twin Cities | A | +0.005 [-0.001, +0.012] [+0.005] | +0.003 [-0.001, +0.006] [+0.066] | -0.002 / +0.008 | -0.048, -0.144, +0.015 |
+| Twin Cities | B | -0.000 [-0.005, +0.004] [+0.000] | +0.011 [+0.008, +0.014] [+0.134] | -0.001 / +0.000 | -0.029, -0.010, +0.003 |
+| Seattle | A | -0.002 [-0.011, +0.006] [-0.002] | -0.008 [-0.016, -0.002] [-0.008] | -0.010 / +0.008 | -0.009, -0.100, +0.005 |
+| Seattle | B | -0.006 [-0.017, +0.002] [-0.006] | -0.006 [-0.010, -0.002] [-0.006] | +0.001 / -0.008 | -0.002, +0.019, -0.008 |
+
+Per-mode intervals and the decomposition of PI − SP* are in the json files. Equivalence (TOST, ±0.01) for the panel-B total PI − plain SP under the geodesic rule: Concepción +0.0006, 90% [+0.0000, +0.0011], equivalent (smallest margin 0.0011); Twin Cities -0.0004, 90% [-0.0038, +0.0033], equivalent (smallest margin 0.0038); Seattle -0.0061, 90% [-0.0150, +0.0010], not equivalent (smallest margin 0.0150).
+
+Reading: **the conclusions do not depend on the cleaning rule.** Every panel-A and panel-B total PI − plain SP under the geodesic rule is within 0.002 nats of the strict-rule value (Concepción +0.012 / +0.0006 against +0.014 / +0.001; Twin Cities +0.005 / −0.0004 against +0.005 / +0.000; Seattle −0.002 / −0.006 against −0.002 / −0.006), the sign pattern of the by-mode and mode/destination decomposition is unchanged (the US walking and bike losses are mode-part losses), and the TOST verdicts at ±0.01 are the same in panel B (equivalent in Concepción and Twin Cities, not in Seattle). PI − SP* is also similar except in the Twin Cities, where the stage-1 selection now picks a different penalised rival (per-crossing step 0.64 instead of 1.0) that is much closer to plain SP, so PI − SP* falls from +0.066 / +0.134 to +0.003 / +0.011: the large Twin Cities PI − SP* of Table 2 depended on a rival that does not generalise.
+
+## Step 5. Exact optimal-route comparator F_opt (Proposition 2), walking only
+
+**Definition and implementation.** For every destination node d (zone nodes of the walking network): c*(u,d) = shortest-path cost (Dijkstra on the reversed graph) and p*(u,d) = total reference probability of **all** shortest paths u→d, by exact dynamic programming on the shortest-path DAG (edge u→v is on the DAG if c(u,v) + c*(v) ≤ c*(u)(1 + 10⁻⁹); solved as a sparse triangular system; P_ref = 1/outdeg(u) per edge, parallel edges counted separately, d absorbing). **F_opt(u,d) = c*(u,d) − log p*(u,d)/θ**, at the same θ as the path integral's walking θ (Concepción 256, Twin Cities 2, Seattle 1). The path integral is F_θ = −log Z_h/θ with Z_h = Z(u,d)/Z(d,d) = total weight of paths ending at the first arrival at d, so F_θ → F_opt as θ → ∞ (Proposition 2). Code `fopt.py`; driver `r6_fopt.py` (strict-rule cleaned halves, stored stage-2 parameters for SP/PI, F_opt variant refit in stage 2 with a warm start at the stored PI parameters).
+
+**Unit test** (`test_fopt.py`): on a 6-node enumerable directed graph with ties, a parallel edge and cycles, for θ = 6, 12, 24, every F_opt(o,d) equals the value computed from the explicitly enumerated shortest paths (max error 4·10⁻¹⁶), every F_θ equals the explicit sum over enumerated paths (truncated at 13 edges; max error 2·10⁻¹⁵), and F_θ − F_opt falls with θ (max 0.0042 at θ = 6, 0.0001 at θ = 12, <10⁻⁴ at θ = 24).
+
+**Diagnostics of the walking matrices (off-diagonal means, km):**
+
+| City | θ | corr(F_opt, F_θ) | F_opt − F_θ | F_opt − plain SP | F_θ − plain SP |
+|---|---|---|---|---|---|
+| Concepción | 256 | 1.0000 | +0.129 | +1.165 | +1.037 |
+| Twin Cities | 2 | 0.8410 | +124.829 | +173.979 | +49.150 |
+| Seattle | 1 | 0.8215 | +176.281 | +234.379 | +58.098 |
+
+At θ = 256 (Concepción) F_θ and F_opt practically coincide; at θ = 1–2 (US cities) they differ by 125–176 km on average, because −log p*/θ is large (P_ref = 1/outdeg makes the reference probability of any particular route tiny over the hundreds of edges of a walking route), while F_θ sums over all routes.
+
+**Results** (gain per test trip [95% CI], origin-zone bootstrap, 1,000 draws; main specification = panel A, bike and car plain = panel B). PI − plain SP = (PI − F_opt) + (F_opt − plain SP): the first term isolates what suboptimal routes add to the exact optimal-route comparator; the second is the reference-walk penalty plus the multiplicity of optimal paths. In panel A the F_opt variant keeps the PI bike and car impedances, so PI − F_opt is clean but F_opt − plain SP also contains the PI-versus-SP bike and car difference; the clean decomposition is panel B.
+
+| City | Panel | PI − F_opt | F_opt − plain SP | PI − plain SP | PI − F_opt by mode (walk, bike, car) | F_opt − plain SP by mode |
+|---|---|---|---|---|---|---|
+| Concepción | A | -0.000 [-0.000, +0.000] | +0.014 [+0.008, +0.021] | +0.014 [+0.008, +0.021] | +0.000, -0.001, -0.000 | +0.011, -0.000, +0.017 |
+| Concepción | B | -0.000 [-0.000, +0.000] | +0.001 [+0.000, +0.002] | +0.001 [+0.000, +0.002] | +0.000, -0.000, -0.000 | -0.001, -0.001, +0.002 |
+| Twin Cities | A | +0.015 [+0.011, +0.020] | -0.010 [-0.018, -0.002] | +0.005 [-0.001, +0.011] | +0.047, +0.024, +0.012 | -0.099, -0.157, +0.002 |
+| Twin Cities | B | +0.019 [+0.014, +0.024] | -0.018 [-0.026, -0.012] | +0.000 [-0.004, +0.004] | +0.059, +0.020, +0.015 | -0.096, -0.028, -0.011 |
+| Seattle | A | +0.030 [+0.024, +0.035] | -0.031 [-0.041, -0.022] | -0.002 [-0.010, +0.006] | +0.076, +0.007, +0.021 | -0.085, -0.109, -0.017 |
+| Seattle | B | +0.028 [+0.022, +0.033] | -0.034 [-0.044, -0.026] | -0.006 [-0.018, +0.002] | +0.069, +0.013, +0.020 | -0.068, +0.005, -0.029 |
+
+Decomposition into mode and destination parts (PI − F_opt / F_opt − plain SP, total): Concepción panel B: mode +0.0000 / +0.0002, destination -0.0001 / +0.0009; Twin Cities panel B: mode -0.0003 / -0.0002, destination +0.0190 / -0.0183; Seattle panel B: mode +0.0009 / +0.0006, destination +0.0273 / -0.0349 (full by-mode decomposition in `r6_fopt_<city>.json`).
+
+Reading:
+- **Concepción (θ = 256):** PI and F_opt are the same model for practical purposes (PI − F_opt −0.000 [−0.000, +0.000] in both panels, within ±0.0003); therefore **all of the path integral's gain over plain SP (+0.014 panel A, +0.001 panel B) is already contained in the optimal-route comparator**, i.e. it comes from the reference-walk penalty and the multiplicity of optimal paths, not from suboptimal routes.
+- **Twin Cities and Seattle (θ = 2, 1):** F_opt is a **worse** comparator than plain SP (F_opt − plain SP is negative in both panels), because −log p*/θ is a large and badly scaled penalty; the path integral beats F_opt by +0.015 / +0.019 (Twin Cities, panels A / B) and +0.030 / +0.028 (Seattle), almost entirely in the destination part, and this is the contribution of suboptimal routes. The two effects roughly cancel, leaving PI − plain SP close to zero (Seattle −0.002 / −0.006; Twin Cities +0.005 / 0.000).
+- So the near-zero PI − plain SP in the US cities is not "path summation adds nothing": it is a sizeable positive contribution of suboptimal routes (PI − F_opt) offset by an equally sizeable penalty of the exact-optimal reference walk (F_opt − plain SP). At the θ that the data choose in Concepción, there is nothing left to add beyond F_opt.
+
+**Limits:** bike and car F_opt were not computed (only walking; the F_opt variant keeps the PI bike and car impedances in panel A and plain SP in panel B); F_opt uses the same θ as the path integral per city (no separate fit of θ for F_opt); Twin Cities and Seattle use the strict-rule cleaned halves only; the F_opt matrices (`fopt_walk_*.npz`) are not versioned.
