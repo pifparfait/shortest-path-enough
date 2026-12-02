@@ -1,0 +1,42 @@
+{
+ "city": "tc",
+ "uniform_ll": -3.4011973816621555,
+ "models": {
+  "Sonnet 5.5, 30-shot": {
+   "requested": 300,
+   "unparseable": 2,
+   "pct_unparseable": 0.6666666666666666,
+   "LL_all_uniform_fallback": -2.0029487090868097,
+   "LL_valid": -1.99356448980778,
+   "stop_max_tokens": 0
+  },
+  "Haiku 5.5, 30-shot": {
+   "requested": 300,
+   "unparseable": 0,
+   "pct_unparseable": 0.0,
+   "LL_all_uniform_fallback": -2.6183334570013446,
+   "LL_valid": -2.6183334570013446,
+   "stop_max_tokens": 0
+  },
+  "Opus 5.5, 30-shot": {
+   "requested": 300,
+   "unparseable": 0,
+   "pct_unparseable": 0.0,
+   "LL_all_uniform_fallback": -2.0882823069925585,
+   "LL_valid": -2.0882823069925585,
+   "stop_max_tokens": 0
+  }
+ },
+ "parse_only": {
+  "Sonnet 5.5, reversed option order": {
+   "requested": 300,
+   "unparseable": 6,
+   "pct_unparseable": 2.0
+  },
+  "Sonnet 5.5, permuted option order": {
+   "requested": 900,
+   "unparseable": 17,
+   "pct_unparseable": 1.8888888888888888
+  }
+ }
+}

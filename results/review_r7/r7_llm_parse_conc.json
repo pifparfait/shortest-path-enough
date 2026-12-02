@@ -1,0 +1,74 @@
+{
+ "city": "conc",
+ "uniform_ll": -3.4011973816621555,
+ "models": {
+  "Haiku 4.5, zero-shot": {
+   "requested": 500,
+   "unparseable": 1,
+   "pct_unparseable": 0.2,
+   "LL_all_uniform_fallback": -4.006687230237839,
+   "LL_valid": -4.007900636748011,
+   "stop_max_tokens": 0
+  },
+  "Haiku 4.5, 30-shot": {
+   "requested": 500,
+   "unparseable": 1,
+   "pct_unparseable": 0.2,
+   "LL_all_uniform_fallback": -3.482067783311283,
+   "LL_valid": -3.4822298482444474,
+   "stop_max_tokens": 0
+  },
+  "Sonnet 5.5, zero-shot": {
+   "requested": 150,
+   "unparseable": 0,
+   "pct_unparseable": 0.0,
+   "LL_all_uniform_fallback": -3.1123342094293207,
+   "LL_valid": -3.1123342094293207,
+   "stop_max_tokens": 0
+  },
+  "Sonnet 5.5, 30-shot (first 200)": {
+   "requested": 200,
+   "unparseable": 0,
+   "pct_unparseable": 0.0,
+   "LL_all_uniform_fallback": -2.2280211345142074,
+   "LL_valid": -2.2280211345142074,
+   "stop_max_tokens": 0
+  },
+  "Sonnet 5.5, 30-shot (extension)": {
+   "requested": 100,
+   "unparseable": 0,
+   "pct_unparseable": 0.0,
+   "LL_all_uniform_fallback": -2.287311946025047,
+   "LL_valid": -2.287311946025047,
+   "stop_max_tokens": 0
+  },
+  "Haiku 5.5, 30-shot": {
+   "requested": 300,
+   "unparseable": 0,
+   "pct_unparseable": 0.0,
+   "LL_all_uniform_fallback": -2.8796700943772082,
+   "LL_valid": -2.8796700943772082,
+   "stop_max_tokens": 0
+  },
+  "Opus 5.5, 30-shot": {
+   "requested": 300,
+   "unparseable": 0,
+   "pct_unparseable": 0.0,
+   "LL_all_uniform_fallback": -2.117342515270917,
+   "LL_valid": -2.117342515270917,
+   "stop_max_tokens": 0
+  }
+ },
+ "parse_only": {
+  "Sonnet 5.5, permuted option order": {
+   "requested": 900,
+   "unparseable": 3,
+   "pct_unparseable": 0.3333333333333333
+  },
+  "Sonnet 5.5, first attempt max_tokens=900 (discarded, rerun)": {
+   "requested": 150,
+   "unparseable": 150,
+   "pct_unparseable": 100.0
+  }
+ }
+}
