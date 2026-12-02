@@ -1,0 +1,161 @@
+{
+ "city": "seattle",
+ "walking_trips_between_distinct_cells": 23545,
+ "all": {
+  "n": 23545,
+  "n_no_duration": 6030,
+  "n_fast_gt7": 7991,
+  "n_slow_lt1": 133,
+  "n_implausible": 8124,
+  "share_implausible": 0.3450414100658314,
+  "share_fast": 0.3393926523678063,
+  "median_speed_kmh": 6.488116184870402,
+  "median_km_sp": 1.2856712341308594
+ },
+ "fit": {
+  "n": 11488,
+  "n_no_duration": 3037,
+  "n_fast_gt7": 3940,
+  "n_slow_lt1": 56,
+  "n_implausible": 3996,
+  "share_implausible": 0.34784122562674097,
+  "share_fast": 0.342966573816156,
+  "median_speed_kmh": 6.62815990447998,
+  "median_km_sp": 1.3145216703414917
+ },
+ "test": {
+  "n": 12057,
+  "n_no_duration": 2993,
+  "n_fast_gt7": 4051,
+  "n_slow_lt1": 77,
+  "n_implausible": 4128,
+  "share_implausible": 0.34237372480716594,
+  "share_fast": 0.3359873932155594,
+  "median_speed_kmh": 6.349664954912095,
+  "median_km_sp": 1.2762258052825928
+ },
+ "by_band_all": {
+  "0-1": {
+   "n": 8043,
+   "n_no_duration": 1817,
+   "n_fast_gt7": 2233,
+   "n_slow_lt1": 84,
+   "n_implausible": 2317,
+   "share_implausible": 0.28807658833768496,
+   "share_fast": 0.27763272410791995,
+   "median_speed_kmh": 5.431069034071818,
+   "median_km_sp": 0.7595938444137573
+  },
+  "1-2": {
+   "n": 9321,
+   "n_no_duration": 2374,
+   "n_fast_gt7": 2966,
+   "n_slow_lt1": 38,
+   "n_implausible": 3004,
+   "share_implausible": 0.3222830168436863,
+   "share_fast": 0.31820620105138936,
+   "median_speed_kmh": 6.339027448133989,
+   "median_km_sp": 1.4107732772827148
+  },
+  "2-3": {
+   "n": 3974,
+   "n_no_duration": 1073,
+   "n_fast_gt7": 1783,
+   "n_slow_lt1": 10,
+   "n_implausible": 1793,
+   "share_implausible": 0.45118268746854556,
+   "share_fast": 0.4486663311524912,
+   "median_speed_kmh": 8.871789693832397,
+   "median_km_sp": 2.4260456562042236
+  },
+  "3-5": {
+   "n": 1523,
+   "n_no_duration": 428,
+   "n_fast_gt7": 733,
+   "n_slow_lt1": 1,
+   "n_implausible": 734,
+   "share_implausible": 0.4819435325016415,
+   "share_fast": 0.4812869336835194,
+   "median_speed_kmh": 9.306658172607422,
+   "median_km_sp": 3.5938847064971924
+  },
+  ">5": {
+   "n": 684,
+   "n_no_duration": 338,
+   "n_fast_gt7": 276,
+   "n_slow_lt1": 0,
+   "n_implausible": 276,
+   "share_implausible": 0.40350877192982454,
+   "share_fast": 0.40350877192982454,
+   "median_speed_kmh": 15.926736831665039,
+   "median_km_sp": 6.756515741348267
+  }
+ },
+ "by_band_test": {
+  "0-1": {
+   "n": 4151,
+   "n_no_duration": 891,
+   "n_fast_gt7": 1105,
+   "n_slow_lt1": 48,
+   "n_implausible": 1153,
+   "share_implausible": 0.27776439412189835,
+   "share_fast": 0.26620091544206215,
+   "median_speed_kmh": 5.2322360674540205,
+   "median_km_sp": 0.7595938444137573
+  },
+  "1-2": {
+   "n": 4874,
+   "n_no_duration": 1184,
+   "n_fast_gt7": 1572,
+   "n_slow_lt1": 27,
+   "n_implausible": 1599,
+   "share_implausible": 0.3280672958555601,
+   "share_fast": 0.3225276979893311,
+   "median_speed_kmh": 6.287839015324911,
+   "median_km_sp": 1.397997498512268
+  },
+  "2-3": {
+   "n": 1977,
+   "n_no_duration": 549,
+   "n_fast_gt7": 896,
+   "n_slow_lt1": 1,
+   "n_implausible": 897,
+   "share_implausible": 0.4537177541729894,
+   "share_fast": 0.4532119372787051,
+   "median_speed_kmh": 9.029180173843171,
+   "median_km_sp": 2.404050350189209
+  },
+  "3-5": {
+   "n": 695,
+   "n_no_duration": 193,
+   "n_fast_gt7": 328,
+   "n_slow_lt1": 1,
+   "n_implausible": 329,
+   "share_implausible": 0.47338129496402875,
+   "share_fast": 0.4719424460431655,
+   "median_speed_kmh": 8.972146224975585,
+   "median_km_sp": 3.71882700920105
+  },
+  ">5": {
+   "n": 360,
+   "n_no_duration": 176,
+   "n_fast_gt7": 150,
+   "n_slow_lt1": 0,
+   "n_implausible": 150,
+   "share_implausible": 0.4166666666666667,
+   "share_fast": 0.4166666666666667,
+   "median_speed_kmh": 17.42611443201701,
+   "median_km_sp": 6.670413017272949
+  }
+ },
+ "implausible_by_reported_distance_speed": {
+  "n_fast_gt7_by_reported_km": 2803,
+  "n_slow_lt1_by_reported_km": 250
+ },
+ "ratio_graph_km_over_reported_km_median": 1.3772031413996848,
+ "duration_minutes_quantiles_5_50_95": [
+  3.0,
+  11.2,
+  40.0
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "new rerun (Anthropic API, T=0)": {
+  "n_answered": 500,
+  "unparseable": 0,
+  "truncated": 0,
+  "ll_floor_1e-3": -3.8946160527843228,
+  "ll_floor_1e-4": -4.0409113596835935,
+  "ll_floor_1e-5": -4.183648825826691,
+  "ll_floor_~0 (1e-12)": -5.182968226187903,
+  "top1": 0.086,
+  "true_prob_exactly_zero": 31,
+  "feynman_same_trips": {
+   "PI": -2.259864410547124,
+   "SPpen": -2.2742735113129853,
+   "SP": -2.3428155718484924
+  },
+  "tin_mean": 642.0,
+  "tout_mean": 432.104,
+  "sec_mean": 2.8780692296028136
+ },
+ "old E9 run (Parley, T=0)": {
+  "n_answered": 500,
+  "unparseable": 1,
+  "truncated": 0,
+  "ll_floor_1e-3": -3.8569128167536966,
+  "ll_floor_1e-4": -4.007900636748011,
+  "ll_floor_1e-5": -4.150926318372881,
+  "ll_floor_~0 (1e-12)": -5.152248598807973,
+  "top1": 0.09819639278557114,
+  "true_prob_exactly_zero": 31,
+  "feynman_same_trips": {
+   "PI": -2.2638781001549355,
+   "SPpen": -2.2781836498600176,
+   "SP": -2.34691734883198
+  },
+  "tin_mean": 642.0,
+  "tout_mean": 434.634,
+  "sec_mean": 3.7397691669464113
+ },
+ "n_both_parsed": 499,
+ "agree_argmax_new_vs_old": 0.8196392785571143,
+ "models_returned": [
+  "claude-haiku-4-5-20251001"
+ ],
+ "dates": [
+  "2026-11-13T12:16:49",
+  "2026-11-13T12:20:59"
+ ]
+}

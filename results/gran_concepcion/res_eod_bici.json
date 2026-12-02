@@ -1,0 +1,165 @@
+{
+  "modo": "bici",
+  "resolucion_h3": 8,
+  "celdas": 227,
+  "red": {
+    "modo": "bici",
+    "vias_usadas": 47920,
+    "nodos": 73197,
+    "aristas_dirigidas": 189956,
+    "km_aristas_dirigidas": 20127.751758886578,
+    "aristas_puente": 1266,
+    "km_por_tipo_dirigido": {
+      "arterial": 1063.5209729490962,
+      "ciclovía": 264.1464339511614,
+      "contrasentido": 732.3642016533826,
+      "peatonal": 1299.7105312549024,
+      "tranquila": 16768.009619078035
+    }
+  },
+  "viajes": {
+    "modo_total": 797,
+    "intracelda_excluidos": 70,
+    "ajuste": 340,
+    "prueba": 387
+  },
+  "hogares": {
+    "ajuste": 142,
+    "prueba": 143
+  },
+  "celda_a_nodo_m": {
+    "mediana": 37.57629572170646,
+    "p95": 268.26973996387187
+  },
+  "B_destinos": {
+    "Sin distancia": {
+      "theta": null,
+      "beta": 0.0,
+      "multiplicadores": null,
+      "loglik_por_viaje_ajuste": -4.8486325330175175,
+      "loglik_por_viaje_prueba": -5.537304436347616
+    },
+    "Euclídea": {
+      "theta": null,
+      "beta": 0.50044,
+      "multiplicadores": null,
+      "loglik_por_viaje_ajuste": -3.2789996224229645,
+      "loglik_por_viaje_prueba": -3.806598321281029
+    },
+    "Camino más corto": {
+      "theta": null,
+      "beta": 0.39755,
+      "multiplicadores": null,
+      "loglik_por_viaje_ajuste": -3.2651715450915937,
+      "loglik_por_viaje_prueba": -3.750032512474537
+    },
+    "Integral de caminos": {
+      "theta": 32.0,
+      "beta": 0.31581,
+      "multiplicadores": null,
+      "loglik_por_viaje_ajuste": -3.277166156875264,
+      "loglik_por_viaje_prueba": -3.7168994676271336
+    },
+    "Camino más corto + tipo de vía": {
+      "theta": null,
+      "beta": 0.39755,
+      "multiplicadores": {
+        "ciclovía": 1.0,
+        "arterial": 1.5,
+        "peatonal": 1.5,
+        "contrasentido": 4.0
+      },
+      "loglik_por_viaje_ajuste": -3.2559812776031656,
+      "loglik_por_viaje_prueba": -3.753375259758565
+    },
+    "Integral de caminos + tipo de vía": {
+      "theta": 16.0,
+      "beta": 0.25088,
+      "multiplicadores": {
+        "ciclovía": 1.0,
+        "arterial": 1.5,
+        "peatonal": 1.5,
+        "contrasentido": 2.0
+      },
+      "loglik_por_viaje_ajuste": -3.268404764806959,
+      "loglik_por_viaje_prueba": -3.703973915858563
+    }
+  },
+  "bootstrap": {
+    "Camino más corto − Euclídea": {
+      "mejora_LL_por_viaje": 0.05656580880649216,
+      "IC95": [
+        0.016142561920574762,
+        0.10642747463830843
+      ]
+    },
+    "Integral de caminos − Camino más corto": {
+      "mejora_LL_por_viaje": 0.03313304484740331,
+      "IC95": [
+        -0.004160746397187459,
+        0.08274201612248999
+      ]
+    },
+    "Integral de caminos + tipo de vía − Camino más corto + tipo de vía": {
+      "mejora_LL_por_viaje": 0.04940134390000207,
+      "IC95": [
+        -0.0011493321572842812,
+        0.11904463439099662
+      ]
+    },
+    "Integral de caminos + tipo de vía − Integral de caminos": {
+      "mejora_LL_por_viaje": 0.012925551768570477,
+      "IC95": [
+        -0.019604939236906198,
+        0.04123595679752725
+      ]
+    },
+    "Camino más corto + tipo de vía − Camino más corto": {
+      "mejora_LL_por_viaje": -0.003342747284028274,
+      "IC95": [
+        -0.04716326580671664,
+        0.029822403894266655
+      ]
+    }
+  },
+  "placebo_tipo_de_via": {
+    "mejora_real": 0.012925551768570477,
+    "mejoras_placebo": [
+      0.0,
+      0.0074486730078524655,
+      -0.011720473482997136,
+      0.004535209848063373,
+      -0.005502541472619622,
+      -0.011979582293462252,
+      -0.014154219748531824,
+      -0.023617214767052842,
+      0.0,
+      -0.011077912741125885
+    ],
+    "real_supera_todos": true
+  },
+  "A_tiempos": {
+    "Euclídea": {
+      "theta": null,
+      "min_por_km": 4.828438215676098,
+      "R2_prueba": -0.317465471207395,
+      "MAE_min": 11.01193309197331,
+      "n": 386
+    },
+    "Camino más corto": {
+      "theta": null,
+      "min_por_km": 3.730154062118289,
+      "R2_prueba": -0.20184467107669368,
+      "MAE_min": 10.773645902885026,
+      "n": 386
+    },
+    "Integral de caminos (longitud esperada)": {
+      "theta": 16.0,
+      "min_por_km": 3.4577876853615623,
+      "R2_prueba": 0.19649879804247705,
+      "MAE_min": 10.113897181073401,
+      "n": 386
+    }
+  },
+  "segundos": 706
+}

@@ -1,0 +1,76 @@
+"""k1_hybrid_hot.py (derived from k1_theta_check.py) - does extending the PI theta grid downward (1/16 ... 1/2; the K1 stage-1 grid started at 1) change K1?
+Per city: compute PI cost matrices at the new thetas for each mode, redo the stage-1 choice of PI on the fit half
+(old profile + new thetas), and if any mode's choice changes, refit nested PI and nested SPpen (stage 2) and recompute K1 (PI - SPpen, joint test LL per trip).
+    python k1_theta_check.py conc|tc|seattle        (needs the city's stage-1 caches; outputs res_k1_theta_<city>.json)"""
+import json, multiprocessing as mp, os, pickle, sys, tempfile, time
+import numpy as np
+HERE = os.path.dirname(os.path.abspath(__file__)); F = os.path.join(HERE, "..")
+city = sys.argv[1]; PROCS = int(os.environ.get("PROCS", "4"))
+HOT = 1 / 256
+TMP = tempfile.mkdtemp(prefix=f"k1chk_{city}_"); os.environ["E2_TMP"] = TMP
+SHP = {"conc": os.path.expanduser(os.environ.get("EOD_ROOT", "~/eod_data") + "/data/osm/raw/chile-250101-free-shp/gis_osm_roads_free_1.shp"),
+       "tc": os.path.join(F, "twin_cities", "data", "osm", "gis_osm_roads_free_1.shp"), "seattle": os.path.join(F, "twin_cities", "data", "osm_wa", "gis_osm_roads_free_1.shp")}[city]
+bb = os.path.join(F, "codigo", "bluebikes"); gc = os.path.join(F, "gran_concepcion"); tc = os.path.join(F, "twin_cities"); se = os.path.join(F, "seattle")
+sys.path[:0] = {"conc": [gc, bb], "tc": [tc, gc, bb], "seattle": [se, tc, gc, bb]}[city]
+import run_eod as E
+import run_eod_e2 as M
+import run_eod_e2_am1 as A
+MODES, EN = M.MODES, M.EN
+if city == "conc":
+    v, cells, _ = M.prep(); zones = None
+    tr, te, chosen, prof = pickle.load(open(os.path.join(gc, "e2_stage1.pkl"), "rb"))
+    build = lambda m: M.build_graph(m, cells, SHP); INIT, TASK = M._init, M.task1
+    PUB = os.path.join(gc, "res_eod_e2.json")
+else:
+    if city == "tc":
+        import run_eod_e2b as B; v, cells, zones = B.prep(); DATA = B.DATA; PUB = os.path.join(tc, "res_e2b.json")
+    else:
+        import run_eod_e2c as C; B = C.B; v, cells, zones = C.prep(); DATA = C.DATA; PUB = os.path.join(se, "res_e2c.json")
+    import e2b_lib as L
+    cid = {c: k for k, c in enumerate(cells)}; nc = len(cells)
+    tr = {m: M.counts(v[(v.modo == m) & v.ajuste], cid, nc) for m in MODES}; te = {m: M.counts(v[(v.modo == m) & ~v.ajuste], cid, nc) for m in MODES}
+    chosen, prof = {}, {}
+    for m in MODES: chosen[m], prof[m], _ = pickle.load(open(os.path.join(DATA, f"e2b_stage1_{EN[m]}.pkl"), "rb"))
+    build = lambda m: B.build_graph(m, cells, zones, SHP)[:2]; INIT, TASK = L.init, L.task1
+nc = len(cells); cid = {c: k for k, c in enumerate(cells)}
+if city == "conc": tr = {m: M.counts(v[(v.modo == m) & v.ajuste], cid, nc) for m in MODES}; te = {m: M.counts(v[(v.modo == m) & ~v.ajuste], cid, nc) for m in MODES}
+
+
+def main():
+    t0 = time.time(); prev = json.load(open(os.path.join(HERE, f"res_k1_theta_{city}.json"))); star = prev["chosen_PI_theta"]
+    ch = {m: dict(chosen[m]) for m in MODES}
+    for m in MODES:
+        G, nodes = build(m); ctx = os.path.join(TMP, "ctx.pkl"); pickle.dump(dict(G=G, nodes=nodes, Ttr=tr[m], modo=m, tmp=TMP), open(ctx, "wb"))
+        need = [("pi", HOT)] + ([("pi", star[EN[m]])] if abs(star[EN[m]] - chosen[m]["PI"]["param"]) > 1e-9 else [])
+        with mp.get_context("spawn").Pool(PROCS, initializer=INIT, initargs=(ctx,)) as pool:
+            res = {s: r for s, r in pool.imap_unordered(TASK, need)}
+        r_hot = res[("pi", HOT)]
+        dst = os.path.join(TMP, f"keep_{EN[m]}_hot.npy"); Ch = np.load(r_hot["path"]) / 16.0; np.save(dst, Ch.astype(np.float32))   # rescale cost so that beta = O(0.1); beta is free, so the family is unchanged
+        llh, _, bh, _, _ = E.best({None: np.where(np.isfinite(Ch), Ch, 1e3)}, tr[m]); r_hot = {"ll_fit": float(llh), "beta": float(bh)}
+        print(f"[{city}/{EN[m]}] hot theta {HOT} (cost/16): fit {r_hot['ll_fit']:.4f} beta {r_hot['beta']:.4f}", flush=True)
+        ch[m]["PIhot"] = {"kind": "pi", "param": HOT, "ll_fit": r_hot["ll_fit"], "beta_single": r_hot["beta"], "path": dst}
+        if ("pi", star[EN[m]]) in res:
+            r = res[("pi", star[EN[m]])]; dst = os.path.join(TMP, f"keep_{EN[m]}_pi.npy"); os.replace(r["path"], dst)
+            ch[m]["PI"] = {"kind": "pi", "param": star[EN[m]], "ll_fit": r["ll_fit"], "beta_single": r["beta"], "path": dst}
+        ch[m]["HYB"] = ch[m]["PI"] if m == "a pie" else ch[m]["SPpen"]
+    Ttr = [tr[m] for m in MODES]; Tte = [te[m] for m in MODES]
+    dpath = os.path.join(TMP, "stage2.pkl"); pickle.dump(dict(chosen=ch, Ttr=Ttr, Tte=Tte), open(dpath, "wb"))
+    PO, info = {}, {}
+    with mp.get_context("spawn").Pool(4, initializer=M._init2, initargs=(dpath,)) as pool:
+        for key, inf, po in pool.imap_unordered(M.stage2_one, [(i, "nested") for i in ("PI", "SPpen", "PIhot", "HYB")]):
+            PO[key[0]] = po; info[key[0]] = inf
+    rng = np.random.default_rng(0); idx = [rng.integers(0, nc, nc) for _ in range(1000)]; wall = sum(Tte[k].sum(1) for k in range(3))
+    def boot(a, b, mode=None):
+        dd = PO[a]["joint"] - PO[b]["joint"]; w = wall
+        if mode is not None: dd = PO[a]["joint_m"][mode] - PO[b]["joint_m"][mode]; w = Tte[mode].sum(1)
+        bs = [dd[i].sum() / max(w[i].sum(), 1) for i in idx]; return {"gain": float(dd.sum() / w.sum()), "CI95": [float(x) for x in np.percentile(bs, [2.5, 97.5])]}
+    comps = {}
+    for a, b in (("PI", "SPpen"), ("PIhot", "SPpen"), ("PI", "PIhot"), ("HYB", "SPpen"), ("HYB", "PI")):
+        comps[f"{a} - {b}"] = {"all": boot(a, b), **{EN[MODES[k]]: boot(a, b, k) for k in range(3)}}
+    out = {"city": city, "hot_theta": HOT, "theta_PI": {EN[m]: ch[m]["PI"]["param"] for m in MODES}, "test_ll": {k: v["ll_test"] for k, v in info.items()},
+           "comparisons": comps, "seconds": round(time.time() - t0)}
+    json.dump(out, open(os.path.join(HERE, f"res_k1_hybrid_hot_{city}.json"), "w"), indent=1, default=float); print(json.dumps(out, indent=1, default=float)[:3500])
+
+
+if __name__ == "__main__":
+    main()

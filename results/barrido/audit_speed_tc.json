@@ -1,0 +1,161 @@
+{
+ "city": "tc",
+ "walking_trips_between_distinct_cells": 5335,
+ "all": {
+  "n": 5335,
+  "n_no_duration": 165,
+  "n_fast_gt7": 1794,
+  "n_slow_lt1": 82,
+  "n_implausible": 1876,
+  "share_implausible": 0.3516401124648547,
+  "share_fast": 0.33626991565135894,
+  "median_speed_kmh": 5.518937491569199,
+  "median_km_sp": 1.1207354068756104
+ },
+ "fit": {
+  "n": 2586,
+  "n_no_duration": 76,
+  "n_fast_gt7": 898,
+  "n_slow_lt1": 44,
+  "n_implausible": 942,
+  "share_implausible": 0.3642691415313225,
+  "share_fast": 0.34725444702242847,
+  "median_speed_kmh": 5.530932021863533,
+  "median_km_sp": 1.1439837217330933
+ },
+ "test": {
+  "n": 2749,
+  "n_no_duration": 89,
+  "n_fast_gt7": 896,
+  "n_slow_lt1": 38,
+  "n_implausible": 934,
+  "share_implausible": 0.33975991269552563,
+  "share_fast": 0.3259367042560931,
+  "median_speed_kmh": 5.491365498187495,
+  "median_km_sp": 1.0944772958755493
+ },
+ "by_band_all": {
+  "0-1": {
+   "n": 2309,
+   "n_no_duration": 119,
+   "n_fast_gt7": 597,
+   "n_slow_lt1": 60,
+   "n_implausible": 657,
+   "share_implausible": 0.2845387613685578,
+   "share_fast": 0.2585534863577306,
+   "median_speed_kmh": 4.616201646400221,
+   "median_km_sp": 0.7392537593841553
+  },
+  "1-2": {
+   "n": 1922,
+   "n_no_duration": 38,
+   "n_fast_gt7": 622,
+   "n_slow_lt1": 17,
+   "n_implausible": 639,
+   "share_implausible": 0.33246618106139436,
+   "share_fast": 0.32362122788761705,
+   "median_speed_kmh": 5.629104682377406,
+   "median_km_sp": 1.3312295079231262
+  },
+  "2-3": {
+   "n": 582,
+   "n_no_duration": 4,
+   "n_fast_gt7": 225,
+   "n_slow_lt1": 3,
+   "n_implausible": 228,
+   "share_implausible": 0.3917525773195876,
+   "share_fast": 0.3865979381443299,
+   "median_speed_kmh": 5.922508426146074,
+   "median_km_sp": 2.3841803073883057
+  },
+  "3-5": {
+   "n": 349,
+   "n_no_duration": 1,
+   "n_fast_gt7": 202,
+   "n_slow_lt1": 2,
+   "n_implausible": 204,
+   "share_implausible": 0.5845272206303725,
+   "share_fast": 0.5787965616045845,
+   "median_speed_kmh": 8.32507038116455,
+   "median_km_sp": 3.6235299110412598
+  },
+  ">5": {
+   "n": 173,
+   "n_no_duration": 3,
+   "n_fast_gt7": 148,
+   "n_slow_lt1": 0,
+   "n_implausible": 148,
+   "share_implausible": 0.8554913294797688,
+   "share_fast": 0.8554913294797688,
+   "median_speed_kmh": 22.730751037597656,
+   "median_km_sp": 7.488184452056885
+  }
+ },
+ "by_band_test": {
+  "0-1": {
+   "n": 1227,
+   "n_no_duration": 66,
+   "n_fast_gt7": 323,
+   "n_slow_lt1": 31,
+   "n_implausible": 354,
+   "share_implausible": 0.2885085574572127,
+   "share_fast": 0.2632436837815811,
+   "median_speed_kmh": 4.671058257420858,
+   "median_km_sp": 0.7392537593841553
+  },
+  "1-2": {
+   "n": 1013,
+   "n_no_duration": 18,
+   "n_fast_gt7": 328,
+   "n_slow_lt1": 5,
+   "n_implausible": 333,
+   "share_implausible": 0.32872655478775914,
+   "share_fast": 0.32379072063178677,
+   "median_speed_kmh": 5.659094452857971,
+   "median_km_sp": 1.3024810552597046
+  },
+  "2-3": {
+   "n": 314,
+   "n_no_duration": 3,
+   "n_fast_gt7": 123,
+   "n_slow_lt1": 1,
+   "n_implausible": 124,
+   "share_implausible": 0.39490445859872614,
+   "share_fast": 0.39171974522292996,
+   "median_speed_kmh": 6.006020632657139,
+   "median_km_sp": 2.3841803073883057
+  },
+  "3-5": {
+   "n": 139,
+   "n_no_duration": 1,
+   "n_fast_gt7": 75,
+   "n_slow_lt1": 1,
+   "n_implausible": 76,
+   "share_implausible": 0.5467625899280576,
+   "share_fast": 0.539568345323741,
+   "median_speed_kmh": 7.839648791721888,
+   "median_km_sp": 3.7448601722717285
+  },
+  ">5": {
+   "n": 56,
+   "n_no_duration": 1,
+   "n_fast_gt7": 47,
+   "n_slow_lt1": 0,
+   "n_implausible": 47,
+   "share_implausible": 0.8392857142857143,
+   "share_fast": 0.8392857142857143,
+   "median_speed_kmh": 28.348386764526367,
+   "median_km_sp": 8.69385051727295
+  }
+ },
+ "implausible_by_reported_distance_speed": {
+  "n_fast_gt7_by_reported_km": 684,
+  "n_slow_lt1_by_reported_km": 82
+ },
+ "ratio_graph_km_over_reported_km_median": 1.2371141124189162,
+ "duration_minutes_quantiles_5_50_95": [
+  2.0,
+  12.0,
+  45.0
+ ]
+}

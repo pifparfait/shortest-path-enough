@@ -1,0 +1,68 @@
+{
+  "puente_osm_ids": [
+    417042295,
+    566741892
+  ],
+  "viajes_auto_eod2015": 9235,
+  "modelos": {
+    "Euclídea": {
+      "theta": null,
+      "beta": 0.1993,
+      "loglik_por_viaje": -4.85738064406714,
+      "cruce_biobio_antes": 0.18680063437691627,
+      "cruce_biobio_despues": 0.18680063437691627
+    },
+    "Camino más corto": {
+      "theta": null,
+      "beta": 0.15832,
+      "loglik_por_viaje": -4.819563536186776,
+      "cruce_biobio_antes": 0.15682178773218342,
+      "cruce_biobio_despues": 0.1717622730079497
+    },
+    "Integral de caminos": {
+      "theta": 16.0,
+      "beta": 0.12577,
+      "loglik_por_viaje": -4.793081430338686,
+      "cruce_biobio_antes": 0.17399600187370784,
+      "cruce_biobio_despues": 0.18858946847495286
+    }
+  },
+  "cambio_llegadas_auto_por_comuna_pct": {
+    "Euclídea": {
+      "Chiguayante": 0.0,
+      "Concepción": 0.0,
+      "Coronel": 0.0,
+      "Hualpen": 0.0,
+      "Hualqui": 0.0,
+      "Lota": 0.0,
+      "Penco": 0.0,
+      "San Pedro de la Paz": 0.0,
+      "Talcahuano": 0.0,
+      "Tomé": 0.0
+    },
+    "Camino más corto": {
+      "Chiguayante": -1.0,
+      "Concepción": -1.26,
+      "Coronel": -0.26,
+      "Hualpen": 0.88,
+      "Hualqui": -0.29,
+      "Lota": -0.23,
+      "Penco": -1.12,
+      "San Pedro de la Paz": 3.36,
+      "Talcahuano": -0.25,
+      "Tomé": -0.18
+    },
+    "Integral de caminos": {
+      "Chiguayante": -1.17,
+      "Concepción": -1.13,
+      "Coronel": -0.36,
+      "Hualpen": 1.26,
+      "Hualqui": -0.4,
+      "Lota": -0.58,
+      "Penco": -1.07,
+      "San Pedro de la Paz": 2.88,
+      "Talcahuano": -0.1,
+      "Tomé": -0.33
+    }
+  }
+}

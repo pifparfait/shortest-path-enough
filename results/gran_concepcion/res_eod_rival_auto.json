@@ -1,0 +1,36 @@
+{
+  "modo": "auto",
+  "modelos": {
+    "Camino más corto": {
+      "theta": null,
+      "beta": 0.15832,
+      "LL_prueba": -4.989129154871143
+    },
+    "Camino más corto + coste por cruce": {
+      "theta": 16.0,
+      "beta": 0.12577,
+      "LL_prueba": -4.977967468742995
+    },
+    "Integral de caminos": {
+      "theta": 16.0,
+      "beta": 0.12577,
+      "LL_prueba": -4.969276774730797
+    }
+  },
+  "bootstrap": {
+    "Integral de caminos − Camino más corto + coste por cruce": {
+      "mejora": 0.008690694012197783,
+      "IC95": [
+        0.0004885574601135195,
+        0.01942976946213601
+      ]
+    },
+    "Camino más corto + coste por cruce − Camino más corto": {
+      "mejora": 0.011161686128148066,
+      "IC95": [
+        0.006527170396496171,
+        0.016371169575811074
+      ]
+    }
+  }
+}

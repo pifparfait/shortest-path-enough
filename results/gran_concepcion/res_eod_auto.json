@@ -1,0 +1,159 @@
+{
+  "modo": "auto",
+  "resolucion_h3": 8,
+  "celdas": 432,
+  "red": {
+    "modo": "auto",
+    "vias_usadas": 34800,
+    "nodos": 48939,
+    "aristas_dirigidas": 112828,
+    "km_aristas_dirigidas": 10716.843219153609,
+    "aristas_puente": 763,
+    "km_por_tipo_dirigido": {
+      "arterial": 843.6769947995465,
+      "autopista": 440.8798216783356,
+      "tranquila": 9432.286402675727
+    }
+  },
+  "viajes": {
+    "modo_total": 9610,
+    "intracelda_excluidos": 375,
+    "ajuste": 4580,
+    "prueba": 4655
+  },
+  "hogares": {
+    "ajuste": 1126,
+    "prueba": 1126
+  },
+  "celda_a_nodo_m": {
+    "mediana": 57.385872796616766,
+    "p95": 3665.445802893032
+  },
+  "B_destinos": {
+    "Sin distancia": {
+      "theta": null,
+      "beta": 0.0,
+      "multiplicadores": null,
+      "loglik_por_viaje_ajuste": -5.347317816855165,
+      "loglik_por_viaje_prueba": -5.552188035533471
+    },
+    "Euclídea": {
+      "theta": null,
+      "beta": 0.1993,
+      "multiplicadores": null,
+      "loglik_por_viaje_ajuste": -4.785634803539601,
+      "loglik_por_viaje_prueba": -5.026770986083459
+    },
+    "Camino más corto": {
+      "theta": null,
+      "beta": 0.15832,
+      "multiplicadores": null,
+      "loglik_por_viaje_ajuste": -4.748788162923695,
+      "loglik_por_viaje_prueba": -4.989129154871143
+    },
+    "Integral de caminos": {
+      "theta": 16.0,
+      "beta": 0.12577,
+      "multiplicadores": null,
+      "loglik_por_viaje_ajuste": -4.7182814258087005,
+      "loglik_por_viaje_prueba": -4.969276774730797
+    },
+    "Camino más corto + tipo de vía": {
+      "theta": null,
+      "beta": 0.31581,
+      "multiplicadores": {
+        "autopista": 0.4,
+        "arterial": 0.6
+      },
+      "loglik_por_viaje_ajuste": -4.737429721100891,
+      "loglik_por_viaje_prueba": -4.988872459878068
+    },
+    "Integral de caminos + tipo de vía": {
+      "theta": 32.0,
+      "beta": 0.25088,
+      "multiplicadores": {
+        "autopista": 0.6,
+        "arterial": 0.6
+      },
+      "loglik_por_viaje_ajuste": -4.710600034273537,
+      "loglik_por_viaje_prueba": -4.971830376068285
+    }
+  },
+  "bootstrap": {
+    "Camino más corto − Euclídea": {
+      "mejora_LL_por_viaje": 0.03764183121231649,
+      "IC95": [
+        0.02692285295285744,
+        0.04697553893187729
+      ]
+    },
+    "Integral de caminos − Camino más corto": {
+      "mejora_LL_por_viaje": 0.01985238014034585,
+      "IC95": [
+        0.00929872571716839,
+        0.03390960013015494
+      ]
+    },
+    "Integral de caminos + tipo de vía − Camino más corto + tipo de vía": {
+      "mejora_LL_por_viaje": 0.017042083809783618,
+      "IC95": [
+        0.0021144194937436707,
+        0.0361209647872355
+      ]
+    },
+    "Integral de caminos + tipo de vía − Integral de caminos": {
+      "mejora_LL_por_viaje": -0.0025536013374869325,
+      "IC95": [
+        -0.011373338780115086,
+        0.006194556940272602
+      ]
+    },
+    "Camino más corto + tipo de vía − Camino más corto": {
+      "mejora_LL_por_viaje": 0.00025669499307529606,
+      "IC95": [
+        -0.00841983642544054,
+        0.007956677827360783
+      ]
+    }
+  },
+  "placebo_tipo_de_via": {
+    "mejora_real": -0.0025536013374869325,
+    "mejoras_placebo": [
+      -0.007343323445588594,
+      -0.009327404792548068,
+      -0.007754939569469297,
+      -0.008361820128376175,
+      -0.010788820270064156,
+      -0.008837846579921751,
+      -0.008983257564672447,
+      -0.008177239250992858,
+      0.0,
+      -0.008790064568719834
+    ],
+    "real_supera_todos": false
+  },
+  "A_tiempos": {
+    "Euclídea": {
+      "theta": null,
+      "min_por_km": 1.6279171831118564,
+      "R2_prueba": 0.35354104961946264,
+      "MAE_min": 9.381922666209302,
+      "n": 4630
+    },
+    "Camino más corto": {
+      "theta": null,
+      "min_por_km": 1.3072439419580952,
+      "R2_prueba": 0.3568469040129443,
+      "MAE_min": 9.356180093887446,
+      "n": 4630
+    },
+    "Integral de caminos (longitud esperada)": {
+      "theta": 4.0,
+      "min_por_km": 1.183034897410195,
+      "R2_prueba": 0.36048725609861854,
+      "MAE_min": 9.325895898090065,
+      "n": 4630
+    }
+  },
+  "segundos": 350
+}

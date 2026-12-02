@@ -1,0 +1,122 @@
+{
+ "osm_leisure": {
+  "real_gain_per_trip": 0.015643229046463314,
+  "real_selected(theta,lambda)_per_direction": [
+   [
+    4.0,
+    64.0
+   ],
+   [
+    1.0,
+    64.0
+   ]
+  ],
+  "n_placebo": 30,
+  "placebo_mean": -0.0038528304035038343,
+  "placebo_p95": 0.05921610893653012,
+  "placebo_max": 0.07254374770526567,
+  "n_placebo_ge_real": 7,
+  "p_value": 0.25806451612903225,
+  "placebo_share_selecting_lambda_ge_32": 0.6333333333333333
+ },
+ "osm_work": {
+  "real_gain_per_trip": 0.08126711817370917,
+  "real_selected(theta,lambda)_per_direction": [
+   [
+    0.25,
+    32.0
+   ],
+   [
+    0.25,
+    64.0
+   ]
+  ],
+  "n_placebo": 30,
+  "placebo_mean": 0.008277726870789844,
+  "placebo_p95": 0.04975728708599764,
+  "placebo_max": 0.062245389270745466,
+  "n_placebo_ge_real": 0,
+  "p_value": 0.03225806451612903,
+  "placebo_share_selecting_lambda_ge_32": 0.38333333333333336
+ },
+ "osm_other": {
+  "real_gain_per_trip": 0.05914379793121299,
+  "real_selected(theta,lambda)_per_direction": [
+   [
+    0.0625,
+    64.0
+   ],
+   [
+    0.0625,
+    64.0
+   ]
+  ],
+  "n_placebo": 30,
+  "placebo_mean": 0.0028821273572221255,
+  "placebo_p95": 0.023779341502199406,
+  "placebo_max": 0.03140766595921248,
+  "n_placebo_ge_real": 0,
+  "p_value": 0.03225806451612903,
+  "placebo_share_selecting_lambda_ge_32": 0.25
+ },
+ "worldcover_leisure": {
+  "real_gain_per_trip": 0.09731721958778852,
+  "real_selected(theta,lambda)_per_direction": [
+   [
+    0.25,
+    8.0
+   ],
+   [
+    0.015625,
+    64.0
+   ]
+  ],
+  "n_placebo": 30,
+  "placebo_mean": 0.030235911066816137,
+  "placebo_p95": 0.0651620135750868,
+  "placebo_max": 0.07895280731921733,
+  "n_placebo_ge_real": 0,
+  "p_value": 0.03225806451612903,
+  "placebo_share_selecting_lambda_ge_32": 0.6
+ },
+ "worldcover_work": {
+  "real_gain_per_trip": 0.0737668397876893,
+  "real_selected(theta,lambda)_per_direction": [
+   [
+    0.0625,
+    64.0
+   ],
+   [
+    0.25,
+    64.0
+   ]
+  ],
+  "n_placebo": 30,
+  "placebo_mean": 0.06886075147882594,
+  "placebo_p95": 0.09472381864743595,
+  "placebo_max": 0.09823221317797136,
+  "n_placebo_ge_real": 18,
+  "p_value": 0.6129032258064516,
+  "placebo_share_selecting_lambda_ge_32": 0.8166666666666667
+ },
+ "worldcover_other": {
+  "real_gain_per_trip": 0.09712864754316668,
+  "real_selected(theta,lambda)_per_direction": [
+   [
+    0.0625,
+    64.0
+   ],
+   [
+    0.0625,
+    64.0
+   ]
+  ],
+  "n_placebo": 30,
+  "placebo_mean": 0.02929793242904089,
+  "placebo_p95": 0.06897726098948377,
+  "placebo_max": 0.07069026626901435,
+  "n_placebo_ge_real": 0,
+  "p_value": 0.03225806451612903,
+  "placebo_share_selecting_lambda_ge_32": 0.4
+ }
+}

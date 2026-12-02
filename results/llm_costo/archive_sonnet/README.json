@@ -1,0 +1,9 @@
+{
+ "note": "Responses copied from out/cache_claude-sonnet-5-5*.jsonl (not modified). Prompts were NOT stored originally; prompts_regenerated_* are rebuilt deterministically (same seeds 0/123) by llm_vs_feynman.py, no API call. Token counts in the caches (tin) are Parley-reported or chars/4 estimates, not Anthropic usage.",
+ "model_id": "claude-sonnet-5-5",
+ "api_original": "Parley (parley.api.mit.edu) chat/completions, temperature 0, max_tokens 6000",
+ "run_dates": {
+  "fs30": "2026-11-11 01:17",
+  "zero_shot": "2026-11-11 01:02"
+ }
+}

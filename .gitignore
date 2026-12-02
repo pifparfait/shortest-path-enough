@@ -1,0 +1,12 @@
+.env
+*.env
+__pycache__/
+*.pyc
+data/
+*.parquet
+*.npy
+*.npz
+*.pkl
+*.accdb
+*.csv
+.DS_Store
