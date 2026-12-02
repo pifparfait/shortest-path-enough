@@ -84,10 +84,50 @@ class Network:
         return self.r, self.c, self.L * m
 
 
-def leer_vias(shp, bbox):
-    import pyogrio
-    df = pyogrio.read_dataframe(shp, bbox=bbox, columns=["fclass", "oneway", "bridge"])
+def _read_shp_pure_python(shp, bbox, columns=None):
+    """pure-python replacement for pyogrio.read_dataframe (pyogrio is not installed in .venv_hABM): polylines + dbf attrs, envelope-intersects-bbox filter"""
+    import struct, pandas as pd
+    from shapely.geometry import LineString, MultiLineString
+    base = shp[:-4]; fields = []
+    with open(base + ".dbf", "rb") as f:
+        h = f.read(32); nrec = struct.unpack("<I", h[4:8])[0]; hl, rl = struct.unpack("<HH", h[8:12])
+        off = 1
+        while True:
+            fd = f.read(32)
+            if fd[0] == 0x0D: break
+            name = fd[:11].split(b"\x00")[0].decode(); ln = fd[16]; fields.append((name, off, ln)); off += ln
+        f.seek(hl); raw = f.read(rl * nrec)
+    want = {c: [x for x in fields if x[0] == c][0] for c in ["fclass", "oneway", "bridge"]}
+    xmin, ymin, xmax, ymax = bbox; rows = {"fclass": [], "oneway": [], "bridge": []}; geoms = []
+    with open(shp, "rb") as f:
+        f.seek(100); i = 0
+        while True:
+            rh = f.read(8)
+            if len(rh) < 8: break
+            clen = struct.unpack(">i", rh[4:])[0] * 2; body = f.read(clen)
+            st = struct.unpack("<i", body[:4])[0]
+            if st == 3:
+                bx0, by0, bx1, by1 = struct.unpack("<4d", body[4:36])
+                if not (bx1 < xmin or bx0 > xmax or by1 < ymin or by0 > ymax):
+                    npart, npt = struct.unpack("<2i", body[36:44])
+                    parts = list(struct.unpack(f"<{npart}i", body[44:44 + 4 * npart])) + [npt]
+                    pts = np.frombuffer(body, "<f8", count=2 * npt, offset=44 + 4 * npart).reshape(npt, 2)
+                    rec = raw[i * rl:(i + 1) * rl]
+                    for k in range(npart):
+                        if parts[k + 1] - parts[k] >= 2:   # multi-part records are split into one row per part
+                            geoms.append(LineString(pts[parts[k]:parts[k + 1]]))
+                            for c, (nm, o, ln) in want.items(): rows[c].append(rec[o:o + ln].decode("utf8", "ignore").strip())
+            i += 1
+    df = pd.DataFrame(rows); df["geometry"] = pd.Series(geoms, dtype=object).values
     return df
+
+
+def leer_vias(shp, bbox):
+    try:
+        import pyogrio
+        return pyogrio.read_dataframe(shp, bbox=bbox, columns=["fclass", "oneway", "bridge"])
+    except ImportError:      # pyogrio not installed: pure-python shapefile reader (same envelope-intersects-bbox filter)
+        return _read_shp_pure_python(shp, bbox)
 
 
 def construir(df, modo):
