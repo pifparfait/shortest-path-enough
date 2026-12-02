@@ -20,7 +20,7 @@ On 2 December 2026 all five tables were regenerated from the raw files and were 
 | Table 1, panel B | `code/llm_costo/llm_identical.py` | `results/llm_costo/out/identical_{conc,tc}.json` |
 | Table 2 | `code/barrido/us_walk_spmode.py <city> strict` | `results/barrido/us_walk_spmode_{conc,tc,seattle}_strict.json`, `us_walk_spmode.json` |
 | Table 3 | `code/gran_concepcion/run_eod_uaa.py` (all trips), `code/barrido/run_uaa_clean.py` (clean walks) | `results/gran_concepcion/res_eod_uaa.json`, `results/barrido/res_uaa_clean.json` |
-| Figure 1 | `code/paper_figs/make_fig1_v4.py` (values typed into the script) | values of Table 1 |
+| Figure 1 | `code/paper_figs/make_fig1_v4.py` | `results/llm_costo/`, `results/review_r5/e3*_conc.json`, `e3*_tc.json` |
 | Figure 2 | `code/agents_scale/run_e9.py`, then `code/paper_figs/make_readable_figs.py` | `results/agents_scale/res_e9.json` |
 | Figure 3 | `code/paper_figs/make_fig2_main_spec.py` | `results/barrido/us_walk_spmode.json` |
 | Figure 4 | `code/paper_figs/make_figures_clean.py` (via `make_readable_figs.py`) | `results/barrido/profile_walk_conc.json`, `res_k1_theta_conc.json`, `results/gran_concepcion/res_eod_e2.json` |
@@ -43,6 +43,7 @@ On 2 December 2026 all five tables were regenerated from the raw files and were 
 | B13 | `code/barrido/multiverse_k1.py` | `results/barrido/MULTIVERSE_K1.json` and the model result files |
 | B14, B16 | `code/barrido/refit_clean.py <city> <rule>` | `results/barrido/res_refit_clean_*.json`, `res_refit_no_implausible.json` |
 | B15 | as B1; `code/twin_cities/run_tc_bounded.py` | `results/gran_concepcion/`, `results/twin_cities/`, `results/seattle/` |
+| B15, Twin Cities walk against plain SP (−0.136) | `code/twin_cities/run_tc_bounded.py` | `results/twin_cities/res_tc_bounded.json`, key `PI - SP (walk)`: −0.1358 [−0.2044, −0.0674] |
 
 ## Supplement: figures (PNG files in `figures/`; file numbers differ from the supplement's)
 
@@ -50,8 +51,8 @@ On 2 December 2026 all five tables were regenerated from the raw files and were 
 | --- | --- | --- | --- |
 | B1 | `FigB1_theta_by_purpose.png` | `paper_figs/make_figures_v3g.py` (via `make_readable_figs.py`) | `results/heterogeneity_surveys/res_e8.json` |
 | B2 | `FigB2_green_placebos.png` | `rutas_verde/figures.py` (`fig_placebo`) | `results/rutas_verde/results/placebos.json`, `testA.json` |
-| 5 | `Fig5_route_choice.png` | `paper_figs/make_figures_v3g.py` | values typed into the script (Table B5) |
-| 6 | `Fig6_green_detours.png` | `paper_figs/make_figures_v3g.py` | values typed into the script (`results/rutas_verde/RESULTS.md`) |
+| 5 | `Fig5_route_choice.png` | `paper_figs/make_fig5_fig6.py` | `results/rutas/r2_*.json` |
+| 6 | `Fig6_green_detours.png` | `paper_figs/make_fig5_fig6.py` | `results/rutas_verde/results/testA.json` |
 | 7 | `Fig10_accessibility_tiers.png` | `paper_figs/make_fig_uaa.py` | `results/paper_figs/res_eod_uaa_copy.json` |
 | 8 | `Fig11_access_map_clean.png` | `paper_figs/recompute_pi256.py`, `fig11_clean.py` | `results/barrido/res_uaa_clean.json`; needs a regenerated impedance matrix and OpenStreetMap points of interest |
 | 9 | `Fig3_gain_by_trip_length.png` | `paper_figs/make_figures_v3g.py` | `results/gran_concepcion/res_e7_mecanismo_pie.json` |
@@ -62,11 +63,24 @@ On 2 December 2026 all five tables were regenerated from the raw files and were 
 
 B.10 audit: `code/barrido/audit_gt5km*.py`, `results/barrido/AUDIT_GT5KM.md`. B.12: `code/nyc_k1/`, `code/redundancy/`, `results/redundancy/`. B.16: `code/review_r5/` (`e1_cycles.py`, `e2_baselines.py`, `f2_cch.py`). B.17: `code/review_r6/`, `code/review_r7/` and their `results/` folders. Clean-clone check: `results/review_r6/REPRO_CLEAN_CLONE.md`.
 
-## Known gaps
+## What has been re-run and what has only been compared
 
-- Table B15, "Walk, against the plain shortest path" for the Twin Cities (−0.136, bounded rival): no stored result file holds this value.
-- Table B1, Seattle, common minus per-mode attractiveness (plain/penalised block): one lower limit is stored as −0.1335 (−0.133 to three decimals), printed as −0.134.
-- Figures 1, 5 and 6 are drawn from values typed into the scripts, not read from result files.
-- The experiments added to the repository during this audit (agents at scale, heterogeneity, routes, green space, synthetic benchmark, accessibility) have not been re-run from a clean clone; only their stored numbers were compared with the supplement.
-- `code/codigo/concepcion/concepcion_model.py`, an early prototype not used by any table above, imports a module `georef` that is not available.
+Re-run from a fresh clone, without stored matrices or caches (see `results/review_r6/REPRO_CLEAN_CLONE.md`):
+
+- the cleaned K1 (strict rule) for the three cities;
+- Table 2, panels A and B, total and by mode.
+
+Re-run from the raw survey files, in a separate folder: the five prepared survey and zone tables (see Data preparation).
+
+Re-run from stored first-stage results of that clone (not from raw data): the bounded-rival check (`run_tc_bounded.py`).
+
+Redrawn from stored results: Figures 1, 5 and 6.
+
+Everything else, including Tables 1, 3 and B1–B16 apart from the items above, was **not** re-run for this audit; its numbers were only compared with the stored result files, or not compared at all (Table 1, Table 3 and the figures other than 1, 5 and 6).
+
+## Notes and known gaps
+
+- Table B1, Seattle: the lower limit printed as −0.134 is the stored value −0.133497 rounded outward; it is intentional.
+- Figures 1, 5 and 6 read their values from `results/`. In Figure 1 the engine's seconds per decision are rounded to one significant figure (they are timings), and the hollow Twin Cities engine point comes from the 298 trips of `e3ext_tc.json`.
+- The experiments on agents at scale, heterogeneity, routes, green space, the synthetic benchmark and accessibility have not been re-run from a clean clone. Some of their scripts expect result files in their own folder.
 - Matrices (`*.npy`), caches and trip-level files are not distributed; the scripts regenerate them from the raw data.

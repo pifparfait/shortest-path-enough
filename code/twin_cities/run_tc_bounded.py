@@ -41,7 +41,9 @@ def main():
         bs = [dd[i].sum() / max(w[i].sum(), 1) for i in idx]; return {"gain": float(dd.sum() / w.sum()), "CI95": [float(x) for x in np.percentile(bs, [2.5, 97.5])]}
     pi, sp_, sp0 = ("PI", "nested"), ("SPpen", "nested"), ("SP", "nested")
     comps = {"K1 joint PI - bounded SPpen": boot(pi, sp_), **{f"K1 {M.EN[M.MODES[k]]} PI - bounded SPpen": boot(pi, sp_, k) for k in range(3)},
-             "bounded SPpen - SP (joint)": boot(sp_, sp0), "PI - SP (joint)": boot(pi, sp0)}
+             "bounded SPpen - SP (joint)": boot(sp_, sp0), "PI - SP (joint)": boot(pi, sp0),
+             **{f"PI - SP ({M.EN[M.MODES[k]]})": boot(pi, sp0, k) for k in range(3)},
+             **{f"bounded SPpen - SP ({M.EN[M.MODES[k]]})": boot(sp_, sp0, k) for k in range(3)}}
     out = {"grid": GRID, "ll_fit_by_grid": {str(k): x for k, x in fit.items()}, "winner": win, "old_SPpen": {k: old[k] for k in ("kind", "param", "ll_fit")},
            "ll_test": {f"{k[0]}/{k[1]}": {kk: res[k][kk] for kk in ("ll_test", "ll_test_by_mode")} for k in res}, "comparisons": comps, "seconds": round(time.time() - t0)}
     json.dump(out, open(os.path.join(HERE, "res_tc_bounded.json"), "w"), indent=1, default=float); print(json.dumps(out, indent=1, default=float))

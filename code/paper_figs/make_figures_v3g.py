@@ -74,17 +74,7 @@ for a, key, ttl in zip(ax, ["a_pie", "auto", None], ["Walking, Concepción", "Ca
 ax[0].set_ylabel("Held-out log-lik per trip (best β)"); ax[0].legend(fontsize=7)
 fig.tight_layout(); fig.savefig(f"{OUT}/fig4_theta_profile.png"); plt.close(fig)
 
-# Fig 5: green/water detours (HARD from rutas_verde/RESULTS.md)
-rows = [("Boston bike, green (1,163 trips)", 0.03, -0.71, 0.82), ("Concepción bike, green", 0.96, 0.13, 1.75)]
-fig, ax = plt.subplots(figsize=(6, 2.6))
-for i, (nm, v, lo, hi) in enumerate(rows[::-1]):
-    ax.plot(v, i, "o", c=C1)
-    if lo is not None: ax.plot([lo, hi], [i, i], c=C1, lw=2)
-ax.axvline(0, c="k", lw=.7); ax.set_yticks(range(len(rows))); ax.set_yticklabels([r[0] for r in rows[::-1]], fontsize=8)
-ax.set_xlabel("Green-exposure coefficient γ (utility per km)"); ax.set_title("Detours towards green space (GPS traces)", fontsize=10)
-ax.text(.98, .04, "Cluster bootstrap by GPS file (2,000 replicates).\nConcepción: fails displaced-layer placebo (percentile 81).\nWalking (9 walkers) inconclusive; not shown.", transform=ax.transAxes, ha="right", fontsize=6.5)
-ax.texts[-1].remove(); ax.set_ylim(-0.5, len(rows) - 0.5)
-fig.tight_layout(); fig.savefig(f"{OUT}/fig5_green_detours.png", bbox_inches="tight"); plt.close(fig)
+# Green-detour and route-choice figures: see make_fig5_fig6.py (values read from results/).
 
 # Fig 6: LLM accuracy vs latency, two cities (Concepcion HARD from LLM_VS_FEYNMAN.md; TC from results json)
 T = L("llm_costo/out/results_tc_claude-sonnet-5-5_fs30.json"); tl = T["llm"]["claude-sonnet-5-5"]
@@ -101,14 +91,6 @@ ax.set_xscale("log"); ax.set_xlabel("Seconds per decision (log scale)"); ax.set_
 ax.set_title("Calibrated sum-over-routes rule vs LLM decision engines", fontsize=10)
 fig.tight_layout(); fig.savefig(f"{OUT}/fig6_llm_cost.png"); plt.close(fig)
 
-# Fig 7: route-choice (HARD from rutas/RESULTADOS.md): PI - SP+detour, log-lik per step
-rc = [("Concepción walk (35)", -0.023, -0.152, 0.080), ("Concepción bike (196)", -0.031, -0.066, 0.007), ("Concepción car (83)", -0.073, -0.105, -0.035), ("Boston bike (1,296)", -0.062, -0.097, -0.034)]
-fig, ax = plt.subplots(figsize=(6, 3))
-for i, (nm, v, lo, hi) in enumerate(rc[::-1]):
-    ax.plot(v, i, "o", c=C2); ax.plot([lo, hi], [i, i], c=C2, lw=2)
-ax.axvline(0, c="k", lw=.7); ax.set_yticks(range(len(rc))); ax.set_yticklabels([r[0] for r in rc[::-1]], fontsize=8)
-ax.set_xlabel("Path integral − shortest path with random detour\n(log-lik per step; negative = path integral worse)"); ax.set_title("Route choice: the path integral does not win", fontsize=10)
-fig.tight_layout(); fig.savefig(f"{OUT}/fig7_route_choice.png"); plt.close(fig)
 # Fig 8: E8 segment heterogeneity
 E8 = L("heterogeneity_surveys/res_e8.json")["A"]["gains"]
 lab = {"purpose2": "Purpose (2)", "purpose3": "Purpose (3)", "time": "Time of day", "age": "Age", "gender": "Gender", "income": "Income"}
