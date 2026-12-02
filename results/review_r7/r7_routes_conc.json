@@ -1,0 +1,147 @@
+{
+ "theta_D": {
+  "walk": 1.0,
+  "bike": 32.0,
+  "car": 1.0
+ },
+ "theta_R": {
+  "walk": 8.0,
+  "bike": 8.0,
+  "car": 8.0
+ },
+ "agents": 1000000,
+ "modes": {
+  "walk": {
+   "agents": 462659,
+   "routes_theta_D": {
+    "theta": 1.0,
+    "n": 20000,
+    "failed": 0,
+    "share_revisit": 0.9757,
+    "share_immediate_backtrack": 0.9744,
+    "cost_ratio_mean": 3.7087939394722658,
+    "cost_ratio_p95": 7.21193586658351,
+    "mean_length_km": 4.0641997548974444,
+    "mean_sp_length_km": 1.2480246902991188
+   },
+   "routes_theta_R": {
+    "theta": 8.0,
+    "n": 20000,
+    "failed": 0,
+    "share_revisit": 0.8452,
+    "share_immediate_backtrack": 0.83895,
+    "cost_ratio_mean": 1.4143210884788777,
+    "cost_ratio_p95": 2.0403682805915007,
+    "mean_length_km": 1.6744507363408885,
+    "mean_sp_length_km": 1.2480246902991188
+   },
+   "flows": {
+    "sp_person_km": 577762.7322453521,
+    "theta_D": {
+     "corr_with_sp_all_edges": 0.5789297053506215,
+     "corr_with_sp_edges_with_flow": 0.563399349870406,
+     "person_km": 1879952.184405453,
+     "person_km_ratio_to_sp": 3.253848127412819,
+     "share_traversals_on_edges_sp_does_not_use": 0.34469196499029703,
+     "share_person_km_on_edges_sp_does_not_use": 0.29284207424334674
+    },
+    "theta_R": {
+     "corr_with_sp_all_edges": 0.6693032153936235,
+     "corr_with_sp_edges_with_flow": 0.655202626205071,
+     "person_km": 774517.4230514818,
+     "person_km_ratio_to_sp": 1.340545832787595,
+     "share_traversals_on_edges_sp_does_not_use": 0.22901443962713178,
+     "share_person_km_on_edges_sp_does_not_use": 0.17098665420028875
+    }
+   }
+  },
+  "bike": {
+   "agents": 43671,
+   "routes_theta_D": {
+    "theta": 32.0,
+    "n": 20000,
+    "failed": 0,
+    "share_revisit": 0.73275,
+    "share_immediate_backtrack": 0.7297,
+    "cost_ratio_mean": 1.0766967268872887,
+    "cost_ratio_p95": 1.191814700257863,
+    "mean_length_km": 2.990982517833031,
+    "mean_sp_length_km": 2.795861457472061
+   },
+   "routes_theta_R": {
+    "theta": 8.0,
+    "n": 20000,
+    "failed": 0,
+    "share_revisit": 0.95075,
+    "share_immediate_backtrack": 0.94815,
+    "cost_ratio_mean": 1.3759680220146049,
+    "cost_ratio_p95": 1.82739300709581,
+    "mean_length_km": 3.693115680682021,
+    "mean_sp_length_km": 2.795861457472061
+   },
+   "flows": {
+    "sp_person_km": 122091.55328287769,
+    "theta_D": {
+     "corr_with_sp_all_edges": 0.6498178134754634,
+     "corr_with_sp_edges_with_flow": 0.6343672561150188,
+     "person_km": 130610.74769992114,
+     "person_km_ratio_to_sp": 1.0697770991356386,
+     "share_traversals_on_edges_sp_does_not_use": 0.16658734705595007,
+     "share_person_km_on_edges_sp_does_not_use": 0.13296717589038945
+    },
+    "theta_R": {
+     "corr_with_sp_all_edges": 0.5675317415212756,
+     "corr_with_sp_edges_with_flow": 0.5505970223261015,
+     "person_km": 161233.00210919805,
+     "person_km_ratio_to_sp": 1.320590964516868,
+     "share_traversals_on_edges_sp_does_not_use": 0.24703799720299055,
+     "share_person_km_on_edges_sp_does_not_use": 0.1985762524316224
+    }
+   }
+  },
+  "car": {
+   "agents": 493670,
+   "routes_theta_D": {
+    "theta": 1.0,
+    "n": 20000,
+    "failed": 0,
+    "share_revisit": 0.9919,
+    "share_immediate_backtrack": 0.99075,
+    "cost_ratio_mean": 2.2826912357625937,
+    "cost_ratio_p95": 4.180366252893606,
+    "mean_length_km": 14.097176047845052,
+    "mean_sp_length_km": 7.5298588578585095
+   },
+   "routes_theta_R": {
+    "theta": 8.0,
+    "n": 20000,
+    "failed": 0,
+    "share_revisit": 0.94295,
+    "share_immediate_backtrack": 0.93775,
+    "cost_ratio_mean": 1.20576009083208,
+    "cost_ratio_p95": 1.528893497991626,
+    "mean_length_km": 8.626068729278307,
+    "mean_sp_length_km": 7.5298588578585095
+   },
+   "flows": {
+    "sp_person_km": 3703729.7934609256,
+    "theta_D": {
+     "corr_with_sp_all_edges": 0.6648973126206823,
+     "corr_with_sp_edges_with_flow": 0.6646824982293152,
+     "person_km": 6938800.552860392,
+     "person_km_ratio_to_sp": 1.8734629521600377,
+     "share_traversals_on_edges_sp_does_not_use": 0.31517207489119703,
+     "share_person_km_on_edges_sp_does_not_use": 0.22629337576009198
+    },
+    "theta_R": {
+     "corr_with_sp_all_edges": 0.776118039729142,
+     "corr_with_sp_edges_with_flow": 0.7753840387300511,
+     "person_km": 4245877.342581576,
+     "person_km_ratio_to_sp": 1.1463788071359395,
+     "share_traversals_on_edges_sp_does_not_use": 0.1392044888437028,
+     "share_person_km_on_edges_sp_does_not_use": 0.0773497030153493
+    }
+   }
+  }
+ }
+}
